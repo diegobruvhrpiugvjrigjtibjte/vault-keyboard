@@ -1,0 +1,42 @@
+load("@aspect_rules_js//js:defs.bzl", "js_binary")
+load("//js:ts.bzl", "ts_library")
+load("//tools:linters.bzl", "buildifier_package_test")
+
+ts_library(
+    name = "update_aosp_dictionaries_lib",
+    srcs = [
+        "differ.ts",
+    ],
+    visibility = ["//visibility:private"],
+    deps = [
+        "//:node_modules/@types/node",
+    ],
+)
+
+ts_library(
+    name = "cli",
+    srcs = ["index.ts"],
+    visibility = ["//visibility:private"],
+    deps = [
+        ":update_aosp_dictionaries_lib",
+        "//:node_modules/@actions/core",
+        "//:node_modules/@types/follow-redirects",
+        "//:node_modules/@types/js-yaml",
+        "//:node_modules/@types/node",
+        "//:node_modules/commander",
+        "//:node_modules/follow-redirects",
+        "//:node_modules/js-yaml",
+        "//:node_modules/tar",
+    ],
+)
+
+js_binary(
+    name = "update_aosp_dictionaries",
+    data = [
+        ":cli",
+        ":update_aosp_dictionaries_lib",
+    ],
+    entry_point = ":cli",
+)
+
+buildifier_package_test()

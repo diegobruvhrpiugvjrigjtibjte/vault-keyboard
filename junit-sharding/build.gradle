@@ -1,0 +1,21 @@
+apply plugin: 'java'
+
+apply from: "${rootDir}/gradle/jacoco.gradle"
+apply from: "${rootDir}/gradle/errorprone.gradle"
+
+dependencies {
+    implementation libs.junit
+    implementation libs.guava
+
+    testImplementation libs.mockito.core
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.named('test') {
+    // fixtures which the tests load. Some fail by design when they run directly.
+    exclude '**/testgrouping/inputs/**'
+}

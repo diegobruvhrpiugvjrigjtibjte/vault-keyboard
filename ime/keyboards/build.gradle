@@ -1,0 +1,20 @@
+apply plugin: 'com.android.library'
+
+apply from: "${rootDir}/gradle/android_general.gradle"
+
+android {
+    buildFeatures {
+        buildConfig = true
+    }
+    namespace 'com.anysoftkeyboard.keyboards'
+}
+
+dependencies {
+    api project(':api')
+    api project(':ime:addons')
+    api project(':ime:touchoffset')
+    implementation project(':ime:base')
+    implementation libs.androidx.annotation
+
+    testImplementation project(':ime:base-test')
+}

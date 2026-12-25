@@ -1,0 +1,105 @@
+load("@aspect_rules_lint//format:defs.bzl", "format_multirun")
+load("@bazel_skylib//rules:native_binary.bzl", "native_binary")
+load("@npm//:prettier/package_json.bzl", prettier = "bin")
+load("@rules_java//java:defs.bzl", "java_binary")
+load("//tools:linters.bzl", "buildifier_package_test")
+
+package(default_visibility = ["//visibility:public"])
+
+prettier.prettier_binary(
+    name = "prettier",
+    data = [
+        "//:prettierignore",
+        "//:prettierrc",
+    ],
+    # Allow the binary to be run outside bazel
+    env = {"BAZEL_BINDIR": "."},
+    fixed_args = [
+        # `require` statements in the config file will be resolved relative to its location
+        # Therefore to make it hermetic, prettier must be pointed at the copy of the config file
+        # in the runfiles folder rather than the one in the source folder.
+        "--config=\"$$JS_BINARY__RUNFILES\"/$(rlocationpath //:prettierrc)",
+        "--ignore-path=\"$$JS_BINARY__RUNFILES\"/$(rlocationpath //:prettierignore)",
+        "--ignore-unknown",
+        "--log-level=warn",
+    ],
+)
+
+native_binary(
+    name = "yamlfmt_runner",
+    src = "@multitool//tools/yamlfmt",
+    args = [
+        "-conf",
+        "$(execpath //:yamlfmt.yml)",
+        "-output_format",
+        "default",
+    ],
+    data = [
+        "//:gitignore",
+        "//:yamlfmt.yml",
+    ],
+)
+
+java_binary(
+    name = "checkstyle",
+    jvm_flags = [
+        "-Dconfig_loc=config/checkstyle",
+    ],
+    main_class = "com.puppycrawl.tools.checkstyle.Main",
+    runtime_deps = ["@checkstyle//jar"],
+)
+
+java_binary(
+    name = "java-format",
+    args = [
+        "--set-exit-if-changed",
+    ],
+    jvm_flags = [
+        "--add-exports jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED",
+        "--add-exports jdk.compiler/com.sun.tools.javac.file=ALL-UNNAMED",
+        "--add-exports jdk.compiler/com.sun.tools.javac.parser=ALL-UNNAMED",
+        "--add-exports jdk.compiler/com.sun.tools.javac.tree=ALL-UNNAMED",
+        "--add-exports jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED",
+    ],
+    main_class = "com.google.googlejavaformat.java.Main",
+    runtime_deps = ["@google-java-format//jar"],
+)
+
+java_binary(
+    name = "crowdin",
+    main_class = "com.crowdin.cli.Cli",
+    runtime_deps = ["@crowdin_cli//:crowdin-cli.jar"],
+)
+
+java_binary(
+    name = "ktfmt",
+    args = [
+        "--set-exit-if-changed",
+        "--meta-style",
+    ],
+    main_class = "com.facebook.ktfmt.cli.Main",
+    runtime_deps = ["@ktfmt//jar"],
+)
+
+# `run`ing this target will format the entire repo
+format_multirun(
+    name = "format",
+    #c = "@llvm_toolchain_llvm//:bin/clang-format",
+    #cc = "@llvm_toolchain_llvm//:bin/clang-format",
+    css = ":prettier",
+    #cuda = "@llvm_toolchain_llvm//:bin/clang-format",
+    html = ":prettier",
+    java = ":java-format",
+    javascript = ":prettier",
+    kotlin = ":ktfmt",
+    markdown = ":prettier",
+    starlark = "@buildifier_prebuilt//:buildifier",
+    yaml = ":yamlfmt_runner",
+)
+
+config_setting(
+    name = "collect_code_coverage",
+    values = {"collect_code_coverage": "true"},
+)
+
+buildifier_package_test()

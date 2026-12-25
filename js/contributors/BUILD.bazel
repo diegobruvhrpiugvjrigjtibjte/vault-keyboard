@@ -1,0 +1,46 @@
+load("@aspect_rules_js//js:defs.bzl", "js_binary")
+load("//js:ts.bzl", "ts_library")
+load("//js:ts_test.bzl", "ts_test")
+load("//tools:linters.bzl", "buildifier_package_test")
+
+ts_library(
+    name = "contributors_lib",
+    srcs = [
+        "contributors.ts",
+    ],
+    visibility = ["//visibility:private"],
+    deps = [
+        "//:node_modules/@actions/github",
+        "//:node_modules/@types/node",
+        "//:node_modules/undici",
+    ],
+)
+
+ts_library(
+    name = "cli",
+    srcs = ["index.ts"],
+    visibility = ["//visibility:private"],
+    deps = [
+        ":contributors_lib",
+        "//:node_modules/@actions/core",
+        "//:node_modules/@types/node",
+        "//:node_modules/commander",
+    ],
+)
+
+js_binary(
+    name = "contributors",
+    data = [
+        ":cli",
+        ":contributors_lib",
+    ],
+    entry_point = ":cli",
+)
+
+ts_test(
+    name = "contributors_tests",
+    entry_point = "contributors.test.ts",
+    deps = [":contributors_lib"],
+)
+
+buildifier_package_test()

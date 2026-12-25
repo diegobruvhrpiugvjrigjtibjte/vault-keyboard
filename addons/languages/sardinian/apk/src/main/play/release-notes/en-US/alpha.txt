@@ -1,0 +1,1 @@
+* New dictionary from CROS, the LSC spell checker: over 450,000 word forms, most used words first
