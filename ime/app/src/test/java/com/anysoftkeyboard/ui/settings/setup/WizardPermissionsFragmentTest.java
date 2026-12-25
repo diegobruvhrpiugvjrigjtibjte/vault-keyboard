@@ -21,7 +21,7 @@ import org.robolectric.RuntimeEnvironment;
 import org.robolectric.Shadows;
 import org.robolectric.annotation.Config;
 
-@Config(sdk = Build.VERSION_CODES.N)
+@Config(sdk = Build.VERSION_CODES.R)
 public class WizardPermissionsFragmentTest
     extends RobolectricWizardFragmentTestCase<WizardPermissionsFragment> {
 

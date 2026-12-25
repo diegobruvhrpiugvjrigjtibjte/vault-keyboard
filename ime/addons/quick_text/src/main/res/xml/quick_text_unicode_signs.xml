@@ -100,6 +100,7 @@
     <Key android:keyLabel="☮️" android:keyOutputText="☮️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="peace,symbol,peace_symbol"/>
     <Key android:keyLabel="&#128334;" android:keyOutputText="&#128334;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="menorah"/>
     <Key android:keyLabel="&#128303;" android:keyOutputText="&#128303;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="dotted,six-pointed,star,dotted_six-pointed_star"/>
+    <Key android:keyLabel="&#129711;" android:keyOutputText="&#129711;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="khanda"/>
     <Key android:keyLabel="♈" android:keyOutputText="♈" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="Aries"/>
     <Key android:keyLabel="♉" android:keyOutputText="♉" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="Taurus"/>
     <Key android:keyLabel="♊" android:keyOutputText="♊" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="Gemini"/>
@@ -135,6 +136,7 @@
     <Key android:keyLabel="&#128261;" android:keyOutputText="&#128261;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="dim,button,dim_button"/>
     <Key android:keyLabel="&#128262;" android:keyOutputText="&#128262;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="bright,button,bright_button"/>
     <Key android:keyLabel="&#128246;" android:keyOutputText="&#128246;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="antenna,bars,antenna_bars"/>
+    <Key android:keyLabel="&#128732;" android:keyOutputText="&#128732;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="wireless"/>
     <Key android:keyLabel="&#128243;" android:keyOutputText="&#128243;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="vibration,mode,vibration_mode"/>
     <Key android:keyLabel="&#128244;" android:keyOutputText="&#128244;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="mobile,phone,off,mobile_phone_off"/>
     <Key android:keyLabel="♀️" android:keyOutputText="♀️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="female,sign,female_sign"/>
@@ -144,6 +146,7 @@
     <Key android:keyLabel="➕" android:keyOutputText="➕" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="plus"/>
     <Key android:keyLabel="➖" android:keyOutputText="➖" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="minus"/>
     <Key android:keyLabel="➗" android:keyOutputText="➗" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="divide"/>
+    <Key android:keyLabel="&#129008;" android:keyOutputText="&#129008;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="heavy,equals,sign,heavy_equals_sign"/>
     <Key android:keyLabel="♾️" android:keyOutputText="♾️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="infinity"/>
     <Key android:keyLabel="‼️" android:keyOutputText="‼️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="double,exclamation,mark,double_exclamation_mark"/>
     <Key android:keyLabel="⁉️" android:keyOutputText="⁉️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="exclamation,question,mark,exclamation_question_mark"/>
@@ -175,6 +178,7 @@
     <Key android:keyLabel="©️" android:keyOutputText="©️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="copyright"/>
     <Key android:keyLabel="®️" android:keyOutputText="®️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="registered"/>
     <Key android:keyLabel="™️" android:keyOutputText="™️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="trade,mark,trade_mark"/>
+    <Key android:keyLabel="&#129759;" android:keyOutputText="&#129759;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="splatter"/>
     <Key android:keyLabel="*️⃣" android:keyOutputText="*️⃣" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="keycap"/>
     <Key android:keyLabel="0️⃣" android:keyOutputText="0️⃣" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="keycap"/>
     <Key android:keyLabel="1️⃣" android:keyOutputText="1️⃣" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="keycap"/>

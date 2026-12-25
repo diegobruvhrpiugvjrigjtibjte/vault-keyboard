@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.VaultScreen" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/vault_bg</item>
+        <item name="android:statusBarColor">@color/vault_bg</item>
+        <item name="android:navigationBarColor">@color/vault_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">@color/vault_accent</item>
+    </style>
+    <color name="vault_bg">#10141C</color>
+    <color name="vault_accent">#7FAEFF</color>
+</resources>

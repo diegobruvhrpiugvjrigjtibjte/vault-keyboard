@@ -19,9 +19,7 @@ package com.menny.android.anysoftkeyboard;
 import android.app.Activity;
 import android.content.Intent;
 import android.os.Bundle;
-import com.anysoftkeyboard.ui.settings.MainSettingsActivity;
-import com.anysoftkeyboard.ui.settings.setup.SetupSupport;
-import com.anysoftkeyboard.ui.settings.setup.SetupWizardActivity;
+import com.vaultsemplice.keyboard.HomeActivity;
 
 /*
  * Why is this class exists?
@@ -49,11 +47,7 @@ public class LauncherSettingsActivity extends Activity {
     if (mLaunched) {
       finish();
     } else {
-      if (SetupSupport.isThisKeyboardEnabled(getApplication())) {
-        startActivity(new Intent(this, MainSettingsActivity.class));
-      } else {
-        startActivity(new Intent(this, SetupWizardActivity.class));
-      }
+      startActivity(new Intent(this, HomeActivity.class));
     }
 
     mLaunched = true;

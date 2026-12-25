@@ -243,6 +243,10 @@ public class TestableAnySoftKeyboard extends SoftKeyboard {
         new ViewGroup.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
     Mockito.doReturn(lp).when(mMockCandidateView).getLayoutParams();
+    // before Android 11 the framework crashes when a view answers null insets
+    Mockito.doAnswer(invocation -> invocation.getArgument(0))
+        .when(mMockCandidateView)
+        .dispatchApplyWindowInsets(Mockito.any());
     Mockito.doReturn(R.id.candidate_view).when(mMockCandidateView).getId();
     Mockito.doAnswer(
             invocation -> {

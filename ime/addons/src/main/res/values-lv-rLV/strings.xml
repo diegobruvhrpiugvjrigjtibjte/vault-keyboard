@@ -3,7 +3,7 @@
     <string name="search_market_for_addons">Meklēt papildinājumus</string>
     <string name="no_market_store_available_title">Nav iespējams meklēt papildinājumus!</string>
     <string name="no_market_store_available">Jūsu ierīcē nevarēja atrast lietotņu veikalu.\nNav iespējams meklēt papildinājumus!</string>
-    <string name="leaving_ask_to_market_title">Iziet no AnySoftKeyboard</string>
-    <string name="leaving_ask_to_market_message">Papildu papildinājumu meklēšana tiek veikta ārējā (citā) lietotnē.\nPlay veikals var rādīt reklāmas un/vai izsekot jūsu lietojumam. Tas nav mūsu, AnySoftKeyboard, kontrolē.</string>
+    <string name="leaving_ask_to_market_title">Iziet no Vault Keyboard</string>
+    <string name="leaving_ask_to_market_message">Papildu papildinājumu meklēšana tiek veikta ārējā (citā) lietotnē.\nPlay veikals var rādīt reklāmas un/vai izsekot jūsu lietojumam. Tas nav mūsu, Vault Keyboard, kontrolē.</string>
     <string name="cta_continue_to_market">Meklēt</string>
 </resources>

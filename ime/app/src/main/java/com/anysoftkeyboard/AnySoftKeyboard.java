@@ -1254,7 +1254,7 @@ public abstract class AnySoftKeyboard extends AnySoftKeyboardColorizeNavBar {
     handleControl();
   }
 
-  private void launchSettings() {
+  protected void launchSettings() {
     hideWindow();
     Intent intent = new Intent();
     intent.setClass(AnySoftKeyboard.this, MainSettingsActivity.class);
@@ -1443,6 +1443,12 @@ public abstract class AnySoftKeyboard extends AnySoftKeyboardColorizeNavBar {
     }
     super.onUpdateSelection(
         oldSelStart, oldSelEnd, newSelStart, newSelEnd, candidatesStart, candidatesEnd);
+  }
+
+  /** Capital or small letters for a text field that is not the one of the app (Vault panel). */
+  protected void setShiftFor(boolean capital) {
+    mShiftKeyState.setActiveState(capital && mKeyboardAutoCap && mAutoCap);
+    handleShift();
   }
 
   private void updateShiftStateNow() {

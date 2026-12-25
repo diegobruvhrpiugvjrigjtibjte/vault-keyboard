@@ -15,7 +15,7 @@ public class QuickTextSettingsFragmentTest
     extends RobolectricFragmentTestCase<QuickTextSettingsFragment> {
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.Q)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testVisibleAtQ() {
     Preference preference = startFragment().findPreference("settings_key_default_emoji_skin_tone");
     Assert.assertNotNull(preference);
@@ -31,7 +31,7 @@ public class QuickTextSettingsFragmentTest
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testVisibleAtN() {
     Preference preference = startFragment().findPreference("settings_key_default_emoji_skin_tone");
     Assert.assertNotNull(preference);

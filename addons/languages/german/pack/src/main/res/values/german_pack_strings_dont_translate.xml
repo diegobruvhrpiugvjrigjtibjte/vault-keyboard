@@ -3,15 +3,15 @@
            xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2"
            tools:ignore="MissingTranslation,TypographyDashes">
 
-    <string name="german_dictionary">German</string>
+    <string name="german_dictionary">Deutsch</string>
 
-    <string name="de_keyboard">German</string>
+    <string name="de_keyboard">Deutsch</string>
     <string name="de_keyboard_description">Created with tudor and Claude Philipona</string>
     <string name="de_keyboard_broad">German broad</string>
     <string name="de_keyboard_broad_description">Slightly broader layout with umlauts as popups (saving keys)</string>
     <string name="de_keyboard_extra">German broad+</string>
     <string name="de_keyboard_extra_description">Slightly broader layout with umlauts as popups (saving keys), also additional characters</string>
-    <string name="de_keyboard_symbols">German</string>
+    <string name="de_keyboard_symbols">Deutsch</string>
     <string name="de_keyboard_symbols_description">QWERTZ layout with umlauts, symbols and numbers as popups (by LuKe)</string>
     <string name="de_keyboard_qwerty">German QWERTY</string>
     <string name="de_keyboard_qwerty_description">Created by Thomas Eizinger</string>

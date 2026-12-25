@@ -64,18 +64,19 @@ android {
 
     namespace calculateApplicationId(project)
 
-    def keystoreFile = file("/tmp/anysoftkeyboard.keystore")
+    // Vault Keyboard: the key and its passwords stay outside the repository, in ~/.config/vault-keyboard
+    def signing = new Properties()
+    def signingFile = new File(System.getProperty("user.home"), ".config/vault-keyboard/keystore.properties")
+    if (signingFile.exists()) signingFile.withInputStream { signing.load(it) }
+    def keystoreFile = file(signing.getProperty("storeFile", "/tmp/anysoftkeyboard.keystore"))
 
     signingConfigs {
         release {
             if (keystoreFile.exists()) {
                 storeFile keystoreFile
-                storePassword System.getenv("KEY_STORE_FILE_PASSWORD")
-                keyAlias getExtValue(project, 'override_release_key_alias', 'packs')
-                keyPassword System.getenv("KEY_STORE_FILE_DEFAULT_ALIAS_PASSWORD")
-                println "Using '${storeFile.absolutePath}' to release APK ${path} (with alias '${keyAlias}')."
-            } else {
-                println "Could not find '${keystoreFile.absolutePath}' file. Release APK will not be signed."
+                storePassword signing.getProperty("storePassword")
+                keyAlias signing.getProperty("keyAlias")
+                keyPassword signing.getProperty("keyPassword")
             }
         }
     }

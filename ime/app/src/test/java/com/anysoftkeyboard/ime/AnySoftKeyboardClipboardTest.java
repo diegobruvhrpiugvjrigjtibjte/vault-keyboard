@@ -416,7 +416,7 @@ public class AnySoftKeyboardClipboardTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.Q)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testClipboardShowsOptionsPasteFirstItemWhenOsClipboardIsEmpty() {
     final String expectedText = "testing something very long";
     mAnySoftKeyboardUnderTest.simulateTextTyping(expectedText);
@@ -544,7 +544,7 @@ public class AnySoftKeyboardClipboardTest extends AnySoftKeyboardBaseTest {
 
   @Test
   @TargetApi(Build.VERSION_CODES.P)
-  @Config(sdk = Build.VERSION_CODES.P)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testDeleteFirstEntryForApi28() {
     final String expectedText = "testing something very long";
     mAnySoftKeyboardUnderTest.simulateTextTyping(expectedText);
@@ -883,7 +883,7 @@ public class AnySoftKeyboardClipboardTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.Q)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testHidesActionIconIfClipboardIsEmptyAndroid28() {
     mClipboardManager.setPrimaryClip(
         new ClipData("text 1", new String[0], new ClipData.Item("text 1")));

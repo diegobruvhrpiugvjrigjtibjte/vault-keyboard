@@ -6,7 +6,7 @@
         <xliff:g id="trace_file">%s</xliff:g>
     </string>
     <string name="menu_about_item">O programu</string>
-    <string name="how_to_pointer_title">Dobrodošli v AnySoftKeyboard</string>
+    <string name="how_to_pointer_title">Dobrodošli v Vault Keyboard</string>
     <string name="change_log_card_version_title_template">\u0020\u0020Zadnje spremembe za v<xliff:g id="name">%s</xliff:g>\u0020\u0020</string>
     <string name="change_log_entry_header_template_without_name">\u0020\u0020v<xliff:g id="code">%s</xliff:g>\u0020\u0020</string>
     <string name="notification_text_testers">To je različica beta. Bodite previdni pri uporabi!</string>
@@ -270,7 +270,7 @@
     <string name="allow_suggestions_restart_summary">Ponovno zaženi predlog besede po premiku kazalke</string>
     <!-- settings - keyboard group -->
     <string name="keyboards_group">Tipkovnice</string>
-    <string name="symbols_keyboard">123!#()</string>
+    <string name="symbols_keyboard">\?123</string>
     <string name="symbols_alt_keyboard">{}\_</string>
     <string name="symbols_alt_num_keyboard">123</string>
     <string name="symbols_phone_keyboard">telefon</string>
@@ -401,7 +401,7 @@
     <string name="created_mem_dump_file">Datoteke izpisa pomnilnika ustvarjena v:
         <xliff:g id="file_path">%s</xliff:g>
     </string>
-    <string name="not_configured_with_click_here">AnySoftKeyboard ni popolnoma nastavljen za uporabo. Kliknite tukaj za nastavitev.</string>
+    <string name="not_configured_with_click_here">Vault Keyboard ni popolnoma nastavljen za uporabo. Kliknite tukaj za nastavitev.</string>
     <string name="not_configured_with_just_click_here">Kliknite tukaj</string>
     <!--  Strings for possible PreferenceActivity Back/Next buttons -->
     <!-- Optional button to Skip a PreferenceActivity [CHAR LIMIT=20] -->
@@ -413,16 +413,16 @@
     <string name="enter_abbreviation_hint">Kratica</string>
     <string name="enter_abbreviation_target_hint">Celotni stavek</string>
     <string name="about_additional_software_licenses">Dodatne programske licence</string>
-    <string name="setup_wizard_step_one_title">Omogoči AnySoftKeyboard</string>
-    <string name="setup_wizard_step_one_details">V tem koraku morate omogočiti <i>AnySoftKeyboard</i>. <i>AnySoftKeyboard</i> preverite v <i>nastavitvah za jezik in vnos</i>. To nam bo omogočilo, da ga zaženemo v vaši napravi.</string>
+    <string name="setup_wizard_step_one_title">Omogoči Vault Keyboard</string>
+    <string name="setup_wizard_step_one_details">V tem koraku morate omogočiti <i>Vault Keyboard</i>. <i>Vault Keyboard</i> preverite v <i>nastavitvah za jezik in vnos</i>. To nam bo omogočilo, da ga zaženemo v vaši napravi.</string>
     <string name="setup_wizard_step_one_action">Pojdi v <i>nastavitve za jezik in vnos</i> …</string>
     <string name="setup_wizard_step_one_action_error_no_settings_activity">Napaka: vaša naprava ne podpira tipkovnic tretjih oseb. AnySoftKeyboarda ni mogoče omogočiti!</string>
     <string name="setup_wizard_step_permissions_title">Omogoči dovoljenja</string>
-    <string name="setup_wizard_step_two_title">Preklopi na AnySoftKeyboard</string>
-    <string name="setup_wizard_step_two_details">Vaš sistem lahko sedaj uporablja <i>AnySoftKeyboard</i>, vendar ni nastavljen kot dejavna tipkovnica.\nS preklopom bo <i>AnySoftKeyboard</i> skupaj z vsemi njenimi značilnostmi vaša nova zaslonska tipkovnica!</string>
+    <string name="setup_wizard_step_two_title">Preklopi na Vault Keyboard</string>
+    <string name="setup_wizard_step_two_details">Vaš sistem lahko sedaj uporablja <i>Vault Keyboard</i>, vendar ni nastavljen kot dejavna tipkovnica.\nS preklopom bo <i>Vault Keyboard</i> skupaj z vsemi njenimi značilnostmi vaša nova zaslonska tipkovnica!</string>
     <string name="setup_wizard_step_two_action">Preklopi dejavne tipkovnice</string>
     <string name="setup_wizard_step_three_title">Kaj sledi</string>
-    <string name="setup_wizard_step_three_details">Hvala, ker ste izbrali <i>AnySoftKeyboard</i>.</string>
+    <string name="setup_wizard_step_three_details">Hvala, ker ste izbrali <i>Vault Keyboard</i>.</string>
     <string name="setup_wizard_step_three_details_done"><b>Končali ste 🎉\nPojdite v svoj priljubljen program in ga preizkusite.</b></string>
     <string name="setup_wizard_step_three_details_actions">Tipkovnico lahko prilagodite po svojem okusu:</string>
     <string name="setup_wizard_step_three_action_languages">Nastavitev jezikov …</string>

@@ -10,7 +10,7 @@
     <string name="settings_default_pop_text_option">on_correction</string>
     <bool name="settings_default_sound_on">false</bool>
     <bool name="settings_default_vibrate_on_long_press">true</bool>
-    <bool name="settings_default_colorize_nav_bar">false</bool>
+    <bool name="settings_default_colorize_nav_bar">true</bool>
     <bool name="settings_default_keyboard_icon_in_status_bar">false</bool>
     <bool name="settings_default_auto_capitalization">true</bool>
     <bool name="settings_default_show_suggestions">true</bool>
@@ -27,7 +27,7 @@
     <bool name="settings_default_do_not_flip_quick_keys_functionality">true</bool>
     <bool name="settings_default_quick_fix">true</bool>
     <bool name="settings_default_key_quick_fix_second_disabled">false</bool>
-    <bool name="settings_default_contacts_dictionary">true</bool>
+    <bool name="settings_default_contacts_dictionary">false</bool>
     <bool name="settings_default_always_hide_language_key">false</bool>
     <string name="settings_default_auto_dictionary_add_threshold">9</string>
     <bool name="settings_default_user_dictionary">true</bool>
@@ -37,7 +37,7 @@
     <bool name="settings_default_key_press_shows_preview_popup">true</bool>
 
     <bool name="settings_default_show_keyboard_name_text_value">true</bool>
-    <bool name="settings_default_show_hint_text_value">true</bool>
+    <bool name="settings_default_show_hint_text_value">false</bool>
     <bool name="settings_default_use_custom_hint_align_value">false</bool>
     <!-- default values for custom hint align are in arrays.xmlso that
          they are near the array of valid values for that preference -->
@@ -54,7 +54,7 @@
     <bool name="settings_default_gesture_typing">false</bool>
     <bool name="settings_default_touch_trajectory_correction">true</bool>
     <bool name="settings_default_touch_offset_calibration">false</bool>
-    <bool name="settings_default_space_bar_slide_moves_cursor">false</bool>
+    <bool name="settings_default_space_bar_slide_moves_cursor">true</bool>
 
     <string name="settings_default_swipe_velocity_threshold">380</string>
     <string name="settings_default_swipe_distance_threshold">140</string>
@@ -65,10 +65,10 @@
     <string name="settings_default_force_locale_setting">System</string>
 
     <string name="settings_default_keyboard_id">@string/main_english_keyboard_id</string>
-    <string name="settings_default_top_row_key">5d945f40-ded5-11e0-9572-0800200c9a66</string>
-    <string name="settings_default_keyboard_theme_key">8774f99e-fb4a-49fa-b8d0-4083f762250a</string>
+    <string name="settings_default_top_row_key">d9d6f590-db8b-11e7-8f1a-0800200c9a66</string>
+    <string name="settings_default_keyboard_theme_key">6d0f1a52-7a3e-4d53-9d0b-5a11c0de0001</string>
     <string name="settings_default_ext_keyboard_key">6f1ecea0-dee2-11e0-9572-0800200c9a66</string>
-    <string name="settings_default_ext_kbd_bottom_row_key">09f8f280-dee2-11e0-9572-0800200c9a66</string>
+    <string name="settings_default_ext_kbd_bottom_row_key">6d0f1a52-7a3e-4d53-9d0b-5a11c0de1001</string>
 
     <bool name="settings_default_auto_space">true</bool>
     <bool name="settings_default_use_key_repeat">true</bool>

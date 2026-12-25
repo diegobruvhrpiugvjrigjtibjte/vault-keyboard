@@ -20,7 +20,7 @@ import org.junit.Test;
 import org.mockito.Mockito;
 import org.robolectric.annotation.Config;
 
-@Config(sdk = Build.VERSION_CODES.N /* testing with minimum supported API 24 */)
+@Config(sdk = Build.VERSION_CODES.Q /* testing with minimum supported API 24 */)
 public class AnySoftKeyboardKeyboardTagsSearcherTest extends AnySoftKeyboardBaseTest {
 
   @Before

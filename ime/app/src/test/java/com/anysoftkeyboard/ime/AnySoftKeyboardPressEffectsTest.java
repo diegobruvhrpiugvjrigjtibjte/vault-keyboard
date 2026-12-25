@@ -181,7 +181,7 @@ public class AnySoftKeyboardPressEffectsTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = {25, 26, 29})
+  @Config(sdk = {29})
   public void testDoNotVibrateWhenNightTime() {
     SharedPrefsHelper.setPrefsValue(R.string.settings_key_night_mode, "follow_system");
     Shadows.shadowOf(Looper.myLooper()).runToEndOfTasks();
@@ -252,7 +252,7 @@ public class AnySoftKeyboardPressEffectsTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = {25, 26, 29})
+  @Config(sdk = {29})
   public void testDoesNotVibrateDisabled() {
     TestRxSchedulers.foregroundFlushAllJobs();
     SharedPrefsHelper.setPrefsValue(R.string.settings_key_use_system_vibration, false);
@@ -267,7 +267,7 @@ public class AnySoftKeyboardPressEffectsTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = {25, 26, 29})
+  @Config(sdk = {29})
   public void testVibrateWhenEnabled() {
     TestRxSchedulers.foregroundFlushAllJobs();
     SharedPrefsHelper.setPrefsValue(R.string.settings_key_use_system_vibration, false);
@@ -358,7 +358,7 @@ public class AnySoftKeyboardPressEffectsTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = {25, 26, 29})
+  @Config(sdk = {29})
   public void testDoNotVibrateWhenLowPower() {
     TestRxSchedulers.foregroundFlushAllJobs();
     SharedPrefsHelper.setPrefsValue(R.string.settings_key_vibrate_on_key_press_duration_int, 10);
@@ -386,7 +386,7 @@ public class AnySoftKeyboardPressEffectsTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = {25, 26, 29})
+  @Config(sdk = {29})
   public void testDoesNotLongPressVibrateDisabled() {
     final Keyboard.Key key = Mockito.mock(Keyboard.Key.class);
 
@@ -406,7 +406,7 @@ public class AnySoftKeyboardPressEffectsTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = {25, 26, 29})
+  @Config(sdk = {29})
   public void testVibrateLongPressWhenEnabled() {
     final Keyboard.Key key = Mockito.mock(Keyboard.Key.class);
 

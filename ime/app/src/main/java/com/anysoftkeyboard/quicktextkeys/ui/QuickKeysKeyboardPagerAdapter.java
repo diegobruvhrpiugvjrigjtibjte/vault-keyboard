@@ -23,6 +23,7 @@ import com.anysoftkeyboard.quicktextkeys.HistoryQuickTextKey;
 import com.anysoftkeyboard.quicktextkeys.QuickTextKey;
 import com.anysoftkeyboard.theme.KeyboardTheme;
 import com.menny.android.anysoftkeyboard.R;
+import com.vaultsemplice.keyboard.EmojiFont;
 import java.util.List;
 import net.evendanan.pixel.ScrollViewWithDisable;
 import net.evendanan.pixel.ViewPagerWithDisable;
@@ -150,24 +151,36 @@ import net.evendanan.pixel.ViewPagerWithDisable;
       mIsAutoFitKeyboards[position] =
           keyboard.getMinWidth() > keyboardViewMaxWidth || addOn instanceof HistoryQuickTextKey;
       if (mIsAutoFitKeyboards[position]) {
-        // fixing up the keyboard, so it will fit nicely in the width
-        int currentY = 0;
-        int xSub = 0;
-        for (Keyboard.Key key : keyboard.getKeys()) {
-          key.y = currentY;
-          key.x -= xSub;
-          if (Keyboard.Key.getEndX(key) > keyboardViewMaxWidth) {
-            currentY += key.height;
-            xSub += key.x;
-            key.y = currentY;
-            key.x = 0;
-          }
-        }
+        layoutAsGrid(keyboard, keyboardViewMaxWidth);
         keyboard.resetDimensions();
       }
     }
     keyboardView.setKeyboard(keyboard);
     return root;
+  }
+
+  /** An even grid: many columns for emoji, fewer for longer texts. */
+  private void layoutAsGrid(@NonNull AnyPopupKeyboard keyboard, int maxWidth) {
+    final float density = mContext.getResources().getDisplayMetrics().density;
+    boolean onlyEmoji = true;
+    for (Keyboard.Key key : keyboard.getKeys()) {
+      if (key.width > 0 && !EmojiFont.isEmoji(key.label)) onlyEmoji = false;
+    }
+    final int columns =
+        onlyEmoji
+            ? Math.max(8, (int) (maxWidth / (48 * density)))
+            : Math.max(4, (int) (maxWidth / (82 * density)));
+    final int cellWidth = maxWidth / columns;
+    final int cellHeight = onlyEmoji ? cellWidth : (int) (48 * density);
+    int index = 0;
+    for (Keyboard.Key key : keyboard.getKeys()) {
+      if (key.width <= 0) continue; // an emoji this phone does not have
+      key.x = (index % columns) * cellWidth;
+      key.y = (index / columns) * cellHeight;
+      key.width = cellWidth;
+      key.height = cellHeight;
+      index++;
+    }
   }
 
   @Override
@@ -179,9 +192,13 @@ import net.evendanan.pixel.ViewPagerWithDisable;
   @Override
   public CharSequence getPageTitle(int position) {
     QuickTextKey key = mAddOns[position];
-    return mContext
-        .getResources()
-        .getString(R.string.quick_text_tab_title_template, key.getKeyOutputText(), key.getName());
+    // the emoji alone: all the groups fit without scrolling
+    final String sign = key.getKeyOutputText().toString().trim();
+    if (EmojiFont.isEmoji(sign) || sign.length() <= 3) return sign;
+    // the groups of text faces have a long sign: a short face stands for them
+    return sign.chars().noneMatch(Character::isLetterOrDigit) || sign.contains("◕")
+        ? "^_^"
+        : key.getName();
   }
 
   @Override

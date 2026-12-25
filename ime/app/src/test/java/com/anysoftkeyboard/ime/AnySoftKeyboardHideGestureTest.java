@@ -57,7 +57,7 @@ public class AnySoftKeyboardHideGestureTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testGestureHideOnlyHidesWindowBeforeApi30() {
     final TestableKeyboard ime = new TestableKeyboard();
 

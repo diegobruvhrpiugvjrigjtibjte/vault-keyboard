@@ -93,6 +93,7 @@ include ':addons:quicktexts'
 include ':addons:quicktexts:bbcodes:pack', ':addons:quicktexts:bbcodes:apk'
 
 include ':ime'
+include ':ime:vault'
 include ':ime:base', ':ime:base-rx', ':ime:base-test', ':ime:prefs'
 include ':ime:notification'
 include ':ime:remote', ':ime:fileprovider'

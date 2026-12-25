@@ -6,11 +6,13 @@ import android.graphics.Color;
 import android.graphics.Paint;
 import android.graphics.PointF;
 import android.graphics.Rect;
+import android.graphics.drawable.ColorDrawable;
 import android.util.AttributeSet;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import com.anysoftkeyboard.ime.InputViewActionsProvider;
 import com.anysoftkeyboard.ime.InputViewBinder;
 import com.anysoftkeyboard.keyboards.views.extradraw.ExtraDraw;
@@ -43,6 +45,10 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
   private ClicksExtraDraw mClicksDrawer;
 
   private int mBottomPadding;
+  // the lock of the Vault layer: always the first thing of the strip
+  @Nullable private View mStartAction;
+  // the Vault panel, between the strip and the keys
+  @Nullable private View mPanel;
 
   public KeyboardViewContainerView(Context context) {
     super(context);
@@ -134,13 +140,14 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
         var child = getChildAt(childIndex);
         if (child.getVisibility() == View.VISIBLE) {
           if (child instanceof ActionsStripSupportedChild) {
-            visible = requestedVisibility;
+            visible = requestedVisibility && mPanel == null;
             break;
           }
         }
       }
 
       final int targetVisibility = visible ? View.VISIBLE : View.GONE;
+      if (mStartAction != null) mStartAction.setVisibility(targetVisibility);
       if (targetVisibility != mCandidateView.getVisibility()) {
         mCandidateView.setVisibility(targetVisibility);
 
@@ -160,6 +167,31 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
     }
   }
 
+  /** A view that stays at the start of the strip, whatever the strip is showing. */
+  public void setStartAction(@Nullable View view) {
+    if (mStartAction != null) removeView(mStartAction);
+    mStartAction = view;
+    if (view != null) {
+      view.setTag(PROVIDER_TAG_ID, view);
+      addView(view);
+      view.setVisibility(mCandidateView.getVisibility());
+    }
+    requestLayout();
+  }
+
+  /** Shows a view above the keys, in place of the strip. Null removes it. */
+  public void setPanel(@Nullable View panel) {
+    if (mPanel == panel) return;
+    final View old = mPanel;
+    mPanel = panel;
+    if (old != null) removeView(old);
+    if (panel != null) {
+      addView(panel, 1, new LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT));
+    }
+    setActionsStripVisibility(mShowActionStrip);
+    requestLayout();
+  }
+
   public void addStripAction(@NonNull StripActionProvider provider, boolean highPriority) {
     for (var stripActionView : mStripActionViews) {
       if (stripActionView.getTag(PROVIDER_TAG_ID) == provider) {
@@ -171,7 +203,7 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
     if (actionView.getParent() != null)
       throw new IllegalStateException("StripActionProvider inflated a view with a parent!");
     actionView.setTag(PROVIDER_TAG_ID, provider);
-    if (mShowActionStrip) {
+    if (mShowActionStrip && mPanel == null) {
       if (highPriority) {
         addView(actionView, FIRST_PROVIDER_VIEW_INDEX);
       } else {
@@ -211,7 +243,14 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
     for (int i = 0; i < count; i++) {
       final View child = getChildAt(i);
       if (child.getVisibility() == View.GONE) continue;
-      if (child.getTag(PROVIDER_TAG_ID) == null) {
+      if (child == mStartAction) {
+        child.layout(left, actionsTop, left + child.getMeasuredWidth(), actionsTop + mActionStripHeight);
+      } else if (child == mCandidateView && mStartAction != null) {
+        // the suggestions start after the lock
+        final int start = left + mStartAction.getMeasuredWidth();
+        child.layout(start, currentTop, right, currentTop + child.getMeasuredHeight());
+        currentTop += child.getMeasuredHeight();
+      } else if (child.getTag(PROVIDER_TAG_ID) == null) {
         child.layout(left, currentTop, right, currentTop + child.getMeasuredHeight());
         currentTop += child.getMeasuredHeight();
       } else {
@@ -229,6 +268,10 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
     mainKeyboard.getHitRect(mExtraPaddingToMainKeyboard);
     mExtraPaddingToMainKeyboard.bottom = mainKeyboard.getTop();
     mExtraPaddingToMainKeyboard.top = mainKeyboard.getTop() - mActionStripHeight / 4;
+    if (mPanel != null || mainKeyboard.getVisibility() != View.VISIBLE) {
+      // no strip above the keys: nothing to give back to them
+      mExtraPaddingToMainKeyboard.setEmpty();
+    }
   }
 
   @Override
@@ -241,7 +284,18 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
       if (child.getVisibility() == View.GONE) continue;
       if (child.getTag(PROVIDER_TAG_ID) != null || child == mCandidateView) {
         // this is an action. we just need to make sure it is measured.
-        measureChild(child, widthMeasureSpec, heightMeasureSpec);
+        if (child == mCandidateView && mStartAction != null) {
+          measureChild(
+              mStartAction,
+              widthMeasureSpec,
+              MeasureSpec.makeMeasureSpec(mActionStripHeight, MeasureSpec.EXACTLY));
+          final int width =
+              Math.max(0, MeasureSpec.getSize(widthMeasureSpec) - mStartAction.getMeasuredWidth());
+          measureChild(
+              child, MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY), heightMeasureSpec);
+        } else {
+          measureChild(child, widthMeasureSpec, heightMeasureSpec);
+        }
       } else {
         measureChild(child, widthMeasureSpec, heightMeasureSpec);
         totalWidth = Math.max(totalWidth, child.getMeasuredWidth());
@@ -277,6 +331,10 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
     if (mCandidateView != null) {
       mCandidateView.setDimmed(dimmed);
     }
+    // the lock is part of the strip: it gets darker with it
+    if (mStartAction != null) {
+      mStartAction.setForeground(dimmed ? new ColorDrawable(0x7F000000) : null);
+    }
   }
 
   public InputViewBinder getStandardKeyboardView() {
@@ -297,6 +355,11 @@ public class KeyboardViewContainerView extends ViewGroup implements ThemeableChi
     for (int childIndex = 0; childIndex < getChildCount(); childIndex++) {
       setThemeForChildView(getChildAt(childIndex));
     }
+  }
+
+  /** The space the system bar takes under the keys. */
+  public int getBottomSpace() {
+    return mBottomPadding;
   }
 
   public void setBottomPadding(int bottomPadding) {

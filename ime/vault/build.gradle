@@ -1,0 +1,30 @@
+// Vault Semplice layer of Vault Keyboard (PolyForm Noncommercial 1.0.0, see LICENSE-VAULT.md).
+// Kept apart from the AnySoftKeyboard modules: own licence, own compiler rules.
+apply plugin: 'com.android.library'
+
+android {
+    namespace 'com.vaultsemplice.keyboard'
+    compileSdkVersion sdkCompileVersion
+    buildToolsVersion androidBuildTools
+
+    defaultConfig {
+        minSdkVersion sdkMinimumVersion
+        consumerProguardFiles 'consumer-rules.pro'
+    }
+    buildFeatures { buildConfig = true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+    testOptions.unitTests.all {
+        maxHeapSize = '3g'
+    }
+}
+
+dependencies {
+    implementation 'org.bouncycastle:bcprov-jdk18on:1.81'
+    implementation 'com.google.zxing:core:3.5.3'
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20250517'
+}

@@ -43,7 +43,7 @@ public class AnyPopupKeyboardAppTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testKeyboardResourceConstructorReadsTagsWithExtension() throws Exception {
     AnyPopupKeyboard keyboard =
         createAnyPopupKeyboard(
@@ -68,7 +68,7 @@ public class AnyPopupKeyboardAppTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testKeyboardSwitchesSkinTone() throws Exception {
     AnyPopupKeyboard keyboardWithGeneric =
         createAnyPopupKeyboard(
@@ -87,7 +87,7 @@ public class AnyPopupKeyboardAppTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testKeyboardWithGenderButNoSkinToneDoesNotCrash() throws Exception {
     AnyPopupKeyboard keyboardWithGender =
         createAnyPopupKeyboard(
@@ -100,7 +100,7 @@ public class AnyPopupKeyboardAppTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testHidesKeysWithNoGlyph() throws Exception {
     AnyPopupKeyboard keyboard =
         createAnyPopupKeyboard(
@@ -119,7 +119,7 @@ public class AnyPopupKeyboardAppTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testDoesNotHideKeysWithJustText() throws Exception {
     MyShadowPaint.addStringWithoutGlyph("(* ^ ω ^) ");
     AnyPopupKeyboard keyboard =

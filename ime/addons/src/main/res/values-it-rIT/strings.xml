@@ -3,7 +3,7 @@
     <string name="search_market_for_addons">Cerca componenti aggiuntivi</string>
     <string name="no_market_store_available_title">Impossibile cercare componenti aggiuntivi!</string>
     <string name="no_market_store_available">Impossibile trovare un app store sul tuo dispositivo.\nImpossibile cercare componenti aggiuntivi!</string>
-    <string name="leaving_ask_to_market_title">Stai uscendo da AnySoftKeyboard</string>
-    <string name="leaving_ask_to_market_message">Cercare componenti aggiuntivi avviene in un\'altra applicazione.\nIl Play Store può mostrarti annunci e/o tracciarne il tuo utilizzo. Questo è al di fuori del controllo di AnySoftKeyboard.</string>
+    <string name="leaving_ask_to_market_title">Stai uscendo da Vault Keyboard</string>
+    <string name="leaving_ask_to_market_message">Cercare componenti aggiuntivi avviene in un\'altra applicazione.\nIl Play Store può mostrarti annunci e/o tracciarne il tuo utilizzo. Questo è al di fuori del controllo di Vault Keyboard.</string>
     <string name="cta_continue_to_market">Cerca</string>
 </resources>

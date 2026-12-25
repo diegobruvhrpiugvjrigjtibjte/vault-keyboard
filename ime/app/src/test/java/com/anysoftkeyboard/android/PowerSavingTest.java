@@ -253,7 +253,7 @@ public class PowerSavingTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testWhenLowPowerSavingModeWithDevicePowerSavingState() {
     Context context = Mockito.spy(getApplicationContext());
     final PowerManager powerManager =

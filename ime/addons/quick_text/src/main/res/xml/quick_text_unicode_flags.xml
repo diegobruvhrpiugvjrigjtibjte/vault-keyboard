@@ -60,6 +60,7 @@
     <Key android:keyLabel="&#127464;&#127475;" android:keyOutputText="&#127464;&#127475;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="flag"/>
     <Key android:keyLabel="&#127464;&#127476;" android:keyOutputText="&#127464;&#127476;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="flag"/>
     <Key android:keyLabel="&#127464;&#127477;" android:keyOutputText="&#127464;&#127477;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="flag"/>
+    <Key android:keyLabel="&#127464;&#127478;" android:keyOutputText="&#127464;&#127478;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="flag"/>
     <Key android:keyLabel="&#127464;&#127479;" android:keyOutputText="&#127464;&#127479;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="flag"/>
     <Key android:keyLabel="&#127464;&#127482;" android:keyOutputText="&#127464;&#127482;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="flag"/>
     <Key android:keyLabel="&#127464;&#127483;" android:keyOutputText="&#127464;&#127483;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="flag"/>

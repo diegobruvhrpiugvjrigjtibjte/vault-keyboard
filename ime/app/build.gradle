@@ -3,8 +3,8 @@ import java.util.stream.Collectors
 
 group 'net.evendanan'
 
-ext.override_app_id = 'com.menny.android.anysoftkeyboard'
-ext.shouldBePublished = true
+ext.override_app_id = 'com.vaultsemplice.keyboard'
+ext.shouldBePublished = false
 ext.override_release_key_alias = 'anysoftkeyboard'
 ext.closedTestingTrackName = 'alpha'
 ext.openTestingTrackName = 'beta'
@@ -15,6 +15,8 @@ apply plugin: 'androidx.navigation.safeargs'
 
 android {
     defaultConfig {
+        versionCode 1
+        versionName '1.0.0'
         //adding additional fields to the BuildConfig class.
         String support_email_address = System.getenv("ANYSOFTKEYBOARD_CRASH_REPORT_EMAIL")
         println 'crash report email is: ' + support_email_address
@@ -96,6 +98,10 @@ android {
         it.java.srcDirs += 'src/debug/java'
         it.res.srcDirs += 'src/debug/res'
     }
+    androidResources {
+        // the emoji font is mapped from the APK, it must not be compressed
+        noCompress += ['ttf']
+    }
     namespace 'com.menny.android.anysoftkeyboard'
 }
 
@@ -103,6 +109,11 @@ dependencies {
     implementation project(':api')
     implementation project(':addons:base')
     implementation project(':addons:languages:english:pack')
+    implementation project(':addons:languages:italian:pack')
+    implementation project(':addons:languages:spain:pack')
+    implementation project(':addons:languages:french:pack')
+    implementation project(':addons:languages:german:pack')
+    implementation project(':ime:vault')
     implementation project(':ime:base')
     implementation project(':ime:base-rx')
     implementation project(':ime:nextword')

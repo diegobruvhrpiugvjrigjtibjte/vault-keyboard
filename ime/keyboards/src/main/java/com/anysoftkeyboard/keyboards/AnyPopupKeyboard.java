@@ -35,6 +35,23 @@ public class AnyPopupKeyboard extends AnyKeyboard {
   @Nullable private final EmojiUtils.SkinTone mDefaultSkinTone;
   @Nullable private final EmojiUtils.Gender mDefaultGender;
   private final Paint mPaint = new Paint();
+  // the emoji font packed in the app: emoji newer than the phone can still be drawn with it
+  private static android.graphics.Typeface sPackedEmoji;
+  private static boolean sPackedEmojiLoaded;
+
+  private static synchronized android.graphics.Typeface packedEmoji(Context context) {
+    if (!sPackedEmojiLoaded) {
+      sPackedEmojiLoaded = true;
+      try {
+        sPackedEmoji =
+            android.graphics.Typeface.createFromAsset(
+                context.getAssets(), "fonts/vault-noto-3d.ttf");
+      } catch (RuntimeException e) {
+        sPackedEmoji = null;
+      }
+    }
+    return sPackedEmoji;
+  }
   private int mAdditionalWidth = 0;
 
   public AnyPopupKeyboard(
@@ -292,6 +309,7 @@ public class AnyPopupKeyboard extends AnyKeyboard {
             super.createKeyFromXml(
                 resourceMapping, askContext, keyboardContext, parent, keyboardDimens, x, y, parser);
 
+    if (mPaint.getTypeface() == null) mPaint.setTypeface(packedEmoji(askContext));
     if (!TextUtils.isEmpty(key.text) && !EmojiUtils.isRenderable(mPaint, key.text)) {
       key.disable();
       key.width = 0;

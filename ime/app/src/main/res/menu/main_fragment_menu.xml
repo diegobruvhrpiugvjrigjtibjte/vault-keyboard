@@ -2,7 +2,7 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
-    <item android:id="@+id/about_menu_option" android:icon="@drawable/ic_menu_action_about"
+    <item android:id="@+id/about_menu_option" android:icon="@drawable/ic_menu_action_about" app:iconTint="?android:attr/textColorPrimary"
         android:title="@string/menu_about_item" app:showAsAction="ifRoom|never" />
 
     <item android:id="@+id/backup_prefs" android:icon="@android:drawable/ic_menu_save"
@@ -11,6 +11,6 @@
           android:title="@string/word_editor_action_restore_words"
           app:showAsAction="never|withText" />
 
-    <item android:id="@+id/tweaks_menu_option" android:icon="@drawable/ic_action_settings_light"
+    <item android:id="@+id/tweaks_menu_option" android:icon="@drawable/ic_action_settings_light" app:iconTint="?android:attr/textColorPrimary"
           android:title="@string/tweaks_group" app:showAsAction="never|withText" />
 </menu>

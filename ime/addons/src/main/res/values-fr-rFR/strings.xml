@@ -3,7 +3,7 @@
     <string name="search_market_for_addons">Rechercher des modules</string>
     <string name="no_market_store_available_title">Impossible de rechercher des modules !</string>
     <string name="no_market_store_available">Aucun magasin installé sur cet appareil.\nImpossible de rechercher des modules !</string>
-    <string name="leaving_ask_to_market_title">Quitter AnySoftKeyboard</string>
-    <string name="leaving_ask_to_market_message">Le recherche de modules complémentaires est effectuée dans une autre application\nLe Play Store pourrait afficher des pubs et/ou suivre votre activité. Ceci est hors du contrôle de AnySoftKeyboard.</string>
+    <string name="leaving_ask_to_market_title">Quitter Vault Keyboard</string>
+    <string name="leaving_ask_to_market_message">Le recherche de modules complémentaires est effectuée dans une autre application\nLe Play Store pourrait afficher des pubs et/ou suivre votre activité. Ceci est hors du contrôle de Vault Keyboard.</string>
     <string name="cta_continue_to_market">Rechercher</string>
 </resources>

@@ -775,6 +775,12 @@ public abstract class AddOnsFactory<E extends AddOn> {
     protected void loadAddOns() {
       super.loadAddOns();
 
+      // Vault: until the user picks an order, the preferred add-ons come first
+      if (TextUtils.isEmpty(mSharedPreferences.getString(mSortedIdsPrefId, ""))) {
+        // a stable sort: the others keep their place
+        Collections.sort(
+            mAddOns, (a, b) -> Integer.compare(preferenceRank(a), preferenceRank(b)));
+      }
       // now forcing order
       String[] order = mSharedPreferences.getString(mSortedIdsPrefId, "").split(",", -1);
       int currentOrderIndex = 0;
@@ -788,6 +794,11 @@ public abstract class AddOnsFactory<E extends AddOn> {
           currentOrderIndex++;
         }
       }
+    }
+
+    /** Vault: the lowest ranks are shown first while the user has not chosen an order. */
+    protected int preferenceRank(@NonNull E addOn) {
+      return 0;
     }
 
     @Override

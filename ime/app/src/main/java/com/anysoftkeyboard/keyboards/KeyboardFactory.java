@@ -104,9 +104,13 @@ public class KeyboardFactory extends AddOnsFactory.MultipleAddOnsFactory<Keyboar
     final boolean supportsGestureTyping =
         attrs.getAttributeBooleanValue(
             null, XML_SUPPORTS_GESTURE_TYPING_ATTRIBUTE, !hasRadicalInput);
-    // A keyboard is enabled by default if it is the first one (index==1)
+    // Vault: several language packs are built in, so the first layout of a pack is enabled by
+    // default only when its language is one of the languages of the phone.
     final boolean keyboardDefault =
-        attrs.getAttributeBooleanValue(null, XML_DEFAULT_ATTRIBUTE, sortIndex == 1);
+        attrs.getAttributeBooleanValue(
+            null,
+            XML_DEFAULT_ATTRIBUTE,
+            sortIndex == 1 && phoneLanguageIndex(askContext, defaultDictionary) >= 0);
 
     // asserting
     if (layoutResId == AddOn.INVALID_RES_ID) {
@@ -155,6 +159,24 @@ public class KeyboardFactory extends AddOnsFactory.MultipleAddOnsFactory<Keyboar
           supportsGestureTyping,
           keyboardDefault);
     }
+  }
+
+  private static int phoneLanguageIndex(Context context, String language) {
+    if (TextUtils.isEmpty(language)) return -1;
+    final String wanted = language.split("[_-]")[0];
+    final android.os.LocaleList locales =
+        context.getResources().getConfiguration().getLocales();
+    for (int i = 0; i < locales.size(); i++) {
+      if (wanted.equalsIgnoreCase(locales.get(i).getLanguage())) return i;
+    }
+    return -1;
+  }
+
+  @Override
+  protected int preferenceRank(@NonNull KeyboardAddOnAndBuilder addOn) {
+    if (!addOn.getKeyboardDefaultEnabled()) return Integer.MAX_VALUE;
+    final int index = phoneLanguageIndex(mContext, addOn.getKeyboardLocale());
+    return index < 0 ? Integer.MAX_VALUE : index;
   }
 
   public boolean hasMultipleAlphabets() {

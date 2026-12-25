@@ -1,0 +1,42 @@
+{
+  "format": "VQR1",
+  "spec": "src/engine/VAULT-QR.md",
+  "vectors": [
+    {
+      "name": "link",
+      "password": "correct horse battery",
+      "content": "https://vaultsemplice.com/download",
+      "code": "VQR1.ARADxKcDSfjfXqupiLIiAtCyLvoj5tDIVFdctrLh586HgPx3xezVQRc54ONfICEi1RD-Oi-kmklSMTnpILpWyB4QmlofEyPnyOtMWi7f5IPO2peK-U8oZbTA8iGIaus",
+      "link": "https://vaultsemplice.com/qr#VQR1.ARADxKcDSfjfXqupiLIiAtCyLvoj5tDIVFdctrLh586HgPx3xezVQRc54ONfICEi1RD-Oi-kmklSMTnpILpWyB4QmlofEyPnyOtMWi7f5IPO2peK-U8oZbTA8iGIaus"
+    },
+    {
+      "name": "wifi",
+      "password": "una frase lunga per il wifi",
+      "content": "WIFI:S:Casa Rossi;T:WPA;P:p\\;ss\\:word;;",
+      "code": "VQR1.ARADgs28210c00ngedZryCqNSyfzcORLNYszwDkwmCcNCmtg9STqj9fFev1bnKMtPX7WLlQlyKZSTNqlL8YRFyYK2ASAyy5vSTMpyFfn-Q4BZ_P3Uj0awvoLTIptV3E",
+      "link": "https://vaultsemplice.com/qr#VQR1.ARADgs28210c00ngedZryCqNSyfzcORLNYszwDkwmCcNCmtg9STqj9fFev1bnKMtPX7WLlQlyKZSTNqlL8YRFyYK2ASAyy5vSTMpyFfn-Q4BZ_P3Uj0awvoLTIptV3E"
+    },
+    {
+      "name": "text-unicode",
+      "password": "pässwörd-àèìòù",
+      "content": "Nota: il codice è 4815 — perché sì.\nSeconda riga ✓",
+      "code": "VQR1.ARADZYx0cLV7sxbjiJUnnW3beTqkXI-8xe8imWbHaCEwgDl6B3uzAyffznxgfOfpZxjSv4o2PZulA1IKWuSwuKa96YGnt2L9wpk6GAfCPn6IcSY_FGOUIu8vnnN4X-3EdsPvAcS-j9mHEnQ29a7F",
+      "link": "https://vaultsemplice.com/qr#VQR1.ARADZYx0cLV7sxbjiJUnnW3beTqkXI-8xe8imWbHaCEwgDl6B3uzAyffznxgfOfpZxjSv4o2PZulA1IKWuSwuKa96YGnt2L9wpk6GAfCPn6IcSY_FGOUIu8vnnN4X-3EdsPvAcS-j9mHEnQ29a7F"
+    },
+    {
+      "name": "nfd-password",
+      "password": "café password",
+      "content": "opened with NFC password",
+      "note": "sealed with the NFD form; must open with \"café password\" (NFC)",
+      "code": "VQR1.ARADNsSfCLw5LUaMlhvBHPPHSVg-__3vtwkIQoB_eS96-s2_NzV-pLtBM3iz6EFcOgrEnao7EpKTHfU-nLxGR7NEyhEqxIPZ_72wWZ56qQ",
+      "link": "https://vaultsemplice.com/qr#VQR1.ARADNsSfCLw5LUaMlhvBHPPHSVg-__3vtwkIQoB_eS96-s2_NzV-pLtBM3iz6EFcOgrEnao7EpKTHfU-nLxGR7NEyhEqxIPZ_72wWZ56qQ"
+    },
+    {
+      "name": "max-length",
+      "password": "abcdefghijkl",
+      "content": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "code": "VQR1.ARADPWSpZcKyZeZEF9ydFUxt2iBDUUekzUZHurxjKZPczbNE-Q4Xex9Qs5-xNFt9tIncSVmfRjfusvLHJhkRKWv7eqTdgM7dqo__zP42htbpY8-5YWY9OhLwZdKyJE9_oGG-22s13XqfMbNRQWLfDoHu57iYXPMvPEyU_h5oTMPL3L1MVBT8Eyh-RB6yNqEPeQIxT_H3l-Ung5bSkuuy-bZ3XVNBBnJ5-FiWGW9NmJR26k33kVs11O5XkOxaDh0taEjmEHMVrBrEkYm4AzLLhW4VWeeOtHWA0ZxIGiObO2YtyDd6hIq5U-KfzeilqEgQjnTPSFBhGur3-UbVF9q5RBJsV9iGd8zcjpvWr0wGluqwIAspJqFgtTVxgP77T6OG_t7HucuNa3WXuRtP9uWI4RqmXMlkks1rr3m8SFUuUJcq8diA9vhN0jH0dGcZbTGzWJHtQkDn-_wiFTWtNDn3hYeFTSBNNmdgbCKI6u8pT8a_lB2cfHz6eAg505meSXzyFjq0Wurei_exZKX57QrwjOPMR4mm4K01ptv2kt4qBEGG2IR1XDE9kced1ldjQ3UMIDe02-ikiy5KzjpWVirHMqcJ-LgravaODphElU2bBl_sbZmsiokjBAsQAviJBK822pFSnZz4IWkE1qar_znJwjRhRd5tqXullFBGaIEU_2gQOPYTL7pXZMMNYO1kSGPthnQh8T_pv-g0myh9_d5viXllqG47CnbOQGxlcBYX3A",
+      "link": "https://vaultsemplice.com/qr#VQR1.ARADPWSpZcKyZeZEF9ydFUxt2iBDUUekzUZHurxjKZPczbNE-Q4Xex9Qs5-xNFt9tIncSVmfRjfusvLHJhkRKWv7eqTdgM7dqo__zP42htbpY8-5YWY9OhLwZdKyJE9_oGG-22s13XqfMbNRQWLfDoHu57iYXPMvPEyU_h5oTMPL3L1MVBT8Eyh-RB6yNqEPeQIxT_H3l-Ung5bSkuuy-bZ3XVNBBnJ5-FiWGW9NmJR26k33kVs11O5XkOxaDh0taEjmEHMVrBrEkYm4AzLLhW4VWeeOtHWA0ZxIGiObO2YtyDd6hIq5U-KfzeilqEgQjnTPSFBhGur3-UbVF9q5RBJsV9iGd8zcjpvWr0wGluqwIAspJqFgtTVxgP77T6OG_t7HucuNa3WXuRtP9uWI4RqmXMlkks1rr3m8SFUuUJcq8diA9vhN0jH0dGcZbTGzWJHtQkDn-_wiFTWtNDn3hYeFTSBNNmdgbCKI6u8pT8a_lB2cfHz6eAg505meSXzyFjq0Wurei_exZKX57QrwjOPMR4mm4K01ptv2kt4qBEGG2IR1XDE9kced1ldjQ3UMIDe02-ikiy5KzjpWVirHMqcJ-LgravaODphElU2bBl_sbZmsiokjBAsQAviJBK822pFSnZz4IWkE1qar_znJwjRhRd5tqXullFBGaIEU_2gQOPYTL7pXZMMNYO1kSGPthnQh8T_pv-g0myh9_d5viXllqG47CnbOQGxlcBYX3A"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
     </string>
     <string name="debug_tracing_finished">Jälitamine õnnestus!\nJälitusfail on\u0020<xliff:g id="trace_file">%s</xliff:g></string>
     <string name="menu_about_item">Meist</string>
-    <string name="how_to_pointer_title">Tere tulemast kasutama AnySoftKeyboard virtuaalset klaviatuuri</string>
+    <string name="how_to_pointer_title">Tere tulemast kasutama Vault Keyboard virtuaalset klaviatuuri</string>
     <string name="change_log_card_version_title_template">\u0020\u0020Muudatused versioonis<xliff:g id="name">%s</xliff:g>\u0020\u0020</string>
     <string name="change_log_entry_header_template_without_name">\u0020\u0020v<xliff:g id="code">%s</xliff:g>\u0020\u0020</string>
     <string name="change_log_url">Rohkem infot veebis:\u0020<xliff:g id="url">%s</xliff:g></string>

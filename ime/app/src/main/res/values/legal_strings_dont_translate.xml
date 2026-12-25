@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation">
-    <string name="privacy_policy">http://anysoftkeyboard.github.io/privacy-policy/</string>
+    <string name="privacy_policy">https://vaultsemplice.com/keyboard#privacy</string>
     <string name="legal_this_app_uses_android_source_code_title">This application uses bits and pieces (including the <i>Support Library</i>) from <b>Android Open Source Project</b> under the following license:</string>
     <string name="legal_this_app_uses_android_source_code_license">Copyright © 2013 The Android Open Source Project\n
 \n
@@ -94,4 +94,17 @@ http://www.apache.org/licenses/LICENSE-2.0\n
 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n
 See the License for the specific language governing permissions and limitations under the License.</string>
 
+    <string name="legal_vault_title"><b>Vault Keyboard</b></string>
+    <string name="legal_vault_license">Copyright 2026 Diego Lacarbonara (vaultsemplice.com)\n
+\n
+Vault Keyboard is a modified version of AnySoftKeyboard, Copyright Menny Even-Danan and contributors, Apache License 2.0. It is not made or endorsed by its authors.\n
+\n
+The Vault Semplice part (encryption, panel, themes, icon) is under the PolyForm Noncommercial License 1.0.0. The app is free for everyone, also for work.\n
+\n
+Emoji: Noto Emoji 3D, Copyright Google LLC, SIL Open Font License 1.1.\n
+Icons: Lucide, Copyright Lucide Contributors, ISC License.\n
+Bouncy Castle, Copyright The Legion of the Bouncy Castle Inc., MIT License.\n
+ZXing, Copyright ZXing authors, Apache License 2.0.\n
+\n
+Full texts: vaultsemplice.com/keyboard</string>
 </resources>

@@ -4,7 +4,7 @@
     <string name="debug_tracing_starting_failed">Échec de l\'initialisation du traçage ! Vérifier le journal pour les détails.</string>
     <string name="debug_tracing_finished">Traçage terminé !\nLe fichier de traces est\u0020<xliff:g id="trace_file">%s</xliff:g></string>
     <string name="menu_about_item">À propos</string>
-    <string name="how_to_pointer_title">Bienvenue sur AnySoftKeyboard</string>
+    <string name="how_to_pointer_title">Bienvenue sur Vault Keyboard</string>
     <string name="change_log_card_version_title_template">\u0020\u0020Dernières modifications pour la v<xliff:g id="name">%s</xliff:g>\u0020\u0020</string>
     <string name="change_log_entry_header_template_without_name">\u0020\u0020v<xliff:g id="code">%s</xliff:g>\u0020\u0020</string>
     <string name="change_log_url">Plus :\u0020
@@ -68,7 +68,7 @@
     <string name="night_mode_sound_control">Désactiver les sons en saisie</string>
     <string name="night_mode_vibration_control">Désactiver les vibrations en saisie</string>
     <string name="power_save_mode_screen">Paramètres économie d’énergie</string>
-    <string name="power_save_mode_description">Le mode économie d’énergie réduira la consommation d’énergie d’AnySoft Keyboard en désactivant ces fonctionnalités :</string>
+    <string name="power_save_mode_description">Le mode économie d’énergie réduira la consommation d’énergie d’Vault Keyboard en désactivant ces fonctionnalités :</string>
     <string name="power_save_mode_state_summary">Actuellement, économie d’énergie déclenchée par : \u0020%s</string>
     <string name="power_save_mode_dialog_title">Activer le mode économie d’énergie</string>
     <string name="power_save_mode_types_never">Jamais</string>
@@ -208,11 +208,11 @@
     <string name="volume_key_for_left_right_support_off_summary">Le bouton de volume + déplace le curseur à gauche, le bouton - à droite.</string>
     <string name="more_ui_settings_group">Interface utilisateur</string>
     <string name="special_dictionaries_group">Dictionnaires spéciaux</string>
-    <string name="special_dictionaries_group_summary">Dictionnaires de suggestion utilisés dans AnySoftKeyboard</string>
+    <string name="special_dictionaries_group_summary">Dictionnaires de suggestion utilisés dans Vault Keyboard</string>
     <string name="use_user_dictionary">Dictionnaire utilisateur</string>
     <string name="use_user_dictionary_on_summary">Suggérer des mots ajoutés par l\'utilisateur (appui double sur une suggestion pour l\'ajouter)</string>
     <string name="always_use_fallback_user_dictionary">Utiliser le stockage privé du dictionnaire utilisateur</string>
-    <string name="always_use_fallback_user_dictionary_on_summary">Utiliser le dictionnaire utilisateur intégré d\'AnySoftKeyboard (stockage privé).</string>
+    <string name="always_use_fallback_user_dictionary_on_summary">Utiliser le dictionnaire utilisateur intégré d\'Vault Keyboard (stockage privé).</string>
     <string name="always_use_fallback_user_dictionary_off_summary">Essayer d\'utiliser le dictionnaire utilisateur intégré global d\'Android.</string>
     <string name="use_auto_dictionary">Dictionnaire automatique</string>
     <string name="use_auto_dictionary_dialog_title">Sélectionner la méthode d\'apprentissage</string>
@@ -335,8 +335,8 @@
     <string name="lang_key_shows_popup_on_summary">La touche de langues ouvrira une fenêtre contextuelle de sélection.</string>
     <string name="lang_key_shows_popup_off_summary">La touche de langues parcourt les langues.</string>
     <string name="settings_os_clipboard_sync">Synchroniser le presse-papiers avec Android</string>
-    <string name="settings_os_clipboard_sync_summary_on">Détecter les changements du presse-papiers et synchroniser avec AnySoft Keyboard</string>
-    <string name="settings_os_clipboard_sync_summary_off">Ne pas suivre les opérations de presse-papiers en dehors d’AnySoft Keyboard.</string>
+    <string name="settings_os_clipboard_sync_summary_on">Détecter les changements du presse-papiers et synchroniser avec Vault Keyboard</string>
+    <string name="settings_os_clipboard_sync_summary_off">Ne pas suivre les opérations de presse-papiers en dehors d’Vault Keyboard.</string>
     <string name="auto_caps">Majuscules automatiques</string>
     <string name="grammar_group">Grammaire</string>
     <string name="keyboard_behavior_group">Comportement</string>
@@ -355,7 +355,7 @@
     <string name="allow_suggestions_restart_summary">Relancer la suggestion de mots à chaque mouvement du curseur</string>
     <!-- settings - keyboard group -->
     <string name="keyboards_group">Claviers</string>
-    <string name="symbols_keyboard">123!#()</string>
+    <string name="symbols_keyboard">\?123</string>
     <string name="symbols_alt_keyboard">{}\_</string>
     <string name="symbols_alt_num_keyboard">123</string>
     <string name="symbols_phone_keyboard">téléphone</string>
@@ -461,11 +461,11 @@
     <string name="settings_long_press_timeout_slower">Plus lente</string>
     <string name="settings_long_press_timeout_never">Jamais</string>
     <string name="settings_force_locale_title">Forcer les paramètres régionaux</string>
-    <string name="settings_force_locale_summary">Forcer les paramètres régionaux utilisés dans d’AnySoftKeyboard (cela met un certain temps à prendre effet). Actuellement : %s</string>
+    <string name="settings_force_locale_summary">Forcer les paramètres régionaux utilisés dans d’Vault Keyboard (cela met un certain temps à prendre effet). Actuellement : %s</string>
     <string name="tweak_workarounds_group">Solutions palliatives</string>
     <string name="workaround_disable_rtl_fix">Désactiver l’écriture de droite à gauche</string>
     <string name="workaround_disable_rtl_fix_summary_on">Utiliser le système pour l’écriture de droite à gauche (téléphones SE)</string>
-    <string name="workaround_disable_rtl_fix_summary_off">Utiliser AnySoftKeyboard pour l’écriture de droite à gauche</string>
+    <string name="workaround_disable_rtl_fix_summary_off">Utiliser Vault Keyboard pour l’écriture de droite à gauche</string>
     <string name="settings_split_state_title_portrait">État initial du clavier scindé/fusionné en portrait</string>
     <string name="settings_split_state_title_landscape">État initial du clavier scindé/fusionné en paysage</string>
     <string name="settings_split_state_summary">Définir si le clavier est scindé par défaut. Actuellement : %s</string>
@@ -514,15 +514,15 @@
     <string name="emoji_default_gender_value_random_type">Genre aléatoire</string>
     <string name="developer_tools">Outils de développement</string>
     <string name="click_for_developer_features">Outils de développement</string>
-    <string name="click_for_developer_features_summary">Divers outils pour les développeurs de AnySoftKeyboard</string>
+    <string name="click_for_developer_features_summary">Divers outils pour les développeurs de Vault Keyboard</string>
     <string name="failed_to_create_mem_dump">Échec de la création du fichier de vidage de mémoire dû à :
         <xliff:g id="message">%s</xliff:g>
     </string>
     <string name="created_mem_dump_file">Fichier de vidage de mémoire créé à :
         <xliff:g id="file_path">%s</xliff:g>
     </string>
-    <string name="not_configured_with_click_here">AnySoftKeyboard n\'est pas totalement configuré pour être utilisé. Appuyer ici pour configurer.</string>
-    <string name="not_notification_permission_text">AnySoftKeyboard n\'a pas votre permission pour envoyer des notifications. Nous pouvons, rarement, avoir besoin de vous notifier des problèmes critiques (comme des plantages).</string>
+    <string name="not_configured_with_click_here">Vault Keyboard n\'est pas totalement configuré pour être utilisé. Appuyer ici pour configurer.</string>
+    <string name="not_notification_permission_text">Vault Keyboard n\'a pas votre permission pour envoyer des notifications. Nous pouvons, rarement, avoir besoin de vous notifier des problèmes critiques (comme des plantages).</string>
     <string name="not_configured_with_just_click_here">Appuyez ici</string>
     <!--  Strings for possible PreferenceActivity Back/Next buttons -->
     <!-- Optional button to Skip a PreferenceActivity [CHAR LIMIT=20] -->
@@ -535,16 +535,16 @@
     <string name="enter_abbreviation_target_hint">Phrase complète</string>
     <string name="toast_error_custom_path_backup">Erreur : n\'importe quelle application contextuelle pourrait être ouverte</string>
     <string name="about_additional_software_licenses">Licences additionnelles de logiciels</string>
-    <string name="setup_wizard_step_one_title">Activer AnySoftKeyboard</string>
-    <string name="setup_wizard_step_one_details">Dans cette étape, il faudra activer <i>AnySoftKeyboard</i>. Merci de cocher « <i>AnySoftKeyboard</i> » dans les paramètres de <i>Langue et saisie</i>. Cela permettra à AnySoftKeyboard de fonctionner sur cet appareil.</string>
+    <string name="setup_wizard_step_one_title">Activer Vault Keyboard</string>
+    <string name="setup_wizard_step_one_details">Dans cette étape, il faudra activer <i>Vault Keyboard</i>. Merci de cocher « <i>Vault Keyboard</i> » dans les paramètres de <i>Langue et saisie</i>. Cela permettra à Vault Keyboard de fonctionner sur cet appareil.</string>
     <string name="setup_wizard_step_one_action">Aller aux paramètres <i>Langue et saisie</i>…</string>
-    <string name="setup_wizard_step_one_action_error_no_settings_activity">Erreur : cet appareil ne gère pas les claviers tiers. AnySoftKeyboard ne peut pas être activé !</string>
+    <string name="setup_wizard_step_one_action_error_no_settings_activity">Erreur : cet appareil ne gère pas les claviers tiers. Vault Keyboard ne peut pas être activé !</string>
     <string name="setup_wizard_step_permissions_title">Activer les autorisations</string>
-    <string name="setup_wizard_step_two_title">Changer pour AnySoftKeyboard</string>
-    <string name="setup_wizard_step_two_details">Ce système peut utiliser <i>AnySoftKeyboard</i> maintenant, mais il n\'est pas défini comme le clavier actif.\nAvec cette modification, <i>AnySoftKeyboard</i> sera le nouveau clavier avec toutes ses fonctionnalités !</string>
+    <string name="setup_wizard_step_two_title">Changer pour Vault Keyboard</string>
+    <string name="setup_wizard_step_two_details">Ce système peut utiliser <i>Vault Keyboard</i> maintenant, mais il n\'est pas défini comme le clavier actif.\nAvec cette modification, <i>Vault Keyboard</i> sera le nouveau clavier avec toutes ses fonctionnalités !</string>
     <string name="setup_wizard_step_two_action">Changer de clavier actif</string>
     <string name="setup_wizard_step_three_title">Et maintenant ?</string>
-    <string name="setup_wizard_step_three_details">Merci d’avoir choisi <i>AnySoft Keyboard</i>.</string>
+    <string name="setup_wizard_step_three_details">Merci d’avoir choisi <i>Vault Keyboard</i>.</string>
     <string name="setup_wizard_step_three_details_done">
         <b>C\'est terminé 🎉\nAller aux applications préférées pour l’essayer.</b>
     </string>
@@ -553,10 +553,10 @@
     <string name="setup_wizard_step_three_action_themes">Sélectionner un thème…</string>
     <string name="setup_wizard_step_three_action_all_settings">Configurer tout le reste…</string>
     <string name="setup_wizard_step_download_title">Télécharger les modules linguistiques</string>
-    <string name="setup_wizard_step_download_details">Réjouissez-vous : <i>AnySoft Keyboard</i> prend en charge plusieurs dizaines de langues. Il est seulement nécessaire de télécharger le module linguistique désiré puis de profiter de la saisie dans n’importe quelle langue sur votre appareil.</string>
+    <string name="setup_wizard_step_download_details">Réjouissez-vous : <i>Vault Keyboard</i> prend en charge plusieurs dizaines de langues. Il est seulement nécessaire de télécharger le module linguistique désiré puis de profiter de la saisie dans n’importe quelle langue sur votre appareil.</string>
     <string name="setup_wizard_step_download_action">Télécharger le module linguistique</string>
     <string name="setup_wizard_step_download_skip_action">Ignorer</string>
-    <string name="ime_crashed_text">Malheureusement il y a un problème avec <i>AnySoftKeyboard</i>. Pas de panique, il y a quelque chose que <b>vous</b> pouvez faire pour aider à résoudre ce problème : nous envoyer le rapport d\'incident. Nous ferons alors notre possible pour résoudre ce plantage et vous faire profiter d\'une expérience de clavier améliorée ! \n\nAvec nos plus sincères excuses, l\'équipe de développement.</string>
+    <string name="ime_crashed_text">Malheureusement il y a un problème avec <i>Vault Keyboard</i>. Pas de panique, il y a quelque chose que <b>vous</b> pouvez faire pour aider à résoudre ce problème : nous envoyer le rapport d\'incident. Nous ferons alors notre possible pour résoudre ce plantage et vous faire profiter d\'une expérience de clavier améliorée ! \n\nAvec nos plus sincères excuses, l\'équipe de développement.</string>
     <string name="ime_crashed_send_button">Envoyer</string>
     <string name="ime_crashed_cancel_button">Annuler</string>
     <string name="ime_crashed_intent_selector_title">Envoyer le rapport de plantage via</string>
@@ -575,7 +575,7 @@
     <string name="wizard_allow_contacts_permission">Permettre les suggestions basées sur les contacts</string>
     <string name="turn_off_contacts_dictionary">Désactiver le dictionnaire des contacts</string>
     <string name="read_more_about_permissions">En savoir plus sur les autorisations…</string>
-    <string name="ask_beta_link_promo">Hello ! Intéressé(e) pour obtenir les nouveautés de <i>AnySoft Keyboard</i> plus vite ? Quelle chance ! Le canal de <i>BÊTA</i> est maintenant disponible pour <b>VOUS</b> ! \nPour cela, il suffit de s\'inscrire avec le lien ci-dessous et de mettre à jour sur <i>Google Play</i> ! \n\n https://play.google.com/apps/testing/com.menny.android.anysoftkeyboard \n\nMerci du coup de main pour éliminer les bogues avant la version publique.</string>
+    <string name="ask_beta_link_promo">Hello ! Intéressé(e) pour obtenir les nouveautés de <i>Vault Keyboard</i> plus vite ? Quelle chance ! Le canal de <i>BÊTA</i> est maintenant disponible pour <b>VOUS</b> ! \nPour cela, il suffit de s\'inscrire avec le lien ci-dessous et de mettre à jour sur <i>Google Play</i> ! \n\n https://play.google.com/apps/testing/com.menny.android.anysoftkeyboard \n\nMerci du coup de main pour éliminer les bogues avant la version publique.</string>
     <string name="clipboard_fine_select_enabled_toast">Sélection des petites lignes. Utiliser les flèches gauche/droite.</string>
     <string name="app_shortcut_keyboards_disabled">Navigation des claviers désactivée</string>
     <string name="app_shortcut_keyboards_long_label">Choisir les dispositions de clavier à utiliser</string>
@@ -599,11 +599,11 @@
     <string name="no_internet_fields_specific_layout">Aucune</string>
     <string name="bottom_nav_home">Accueil</string>
     <string name="setup_wizard_welcome_title">Bienvenue !</string>
-    <string name="setup_wizard_welcome_sub_title">Merci d\'essayer AnySoftKeyboard !</string>
-    <string name="setup_wizard_welcome_info">Comme avec les autres claviers Android, AnySoftKeyboard doit être activé dans les paramètres du système. Cela est requis par Android pour s\'assurer que les données saisies ne sont pas volées par des claviers mouchards*.</string>
+    <string name="setup_wizard_welcome_sub_title">Merci d\'essayer Vault Keyboard !</string>
+    <string name="setup_wizard_welcome_info">Comme avec les autres claviers Android, Vault Keyboard doit être activé dans les paramètres du système. Cela est requis par Android pour s\'assurer que les données saisies ne sont pas volées par des claviers mouchards*.</string>
     <string name="setup_wizard_welcome_info_2">Prêt ? Cliquer ci-dessous pour commencer et être accompagné.</string>
     <string name="setup_wizard_welcome_start_action">Démarrer l\'installation…</string>
-    <string name="setup_wizard_welcome_info_footnote">* Bien sûr, AnySoftKeyboard n\'est pas un mouchard. Son code source est disponible pour le vérifier. De plus AnySoftKeyboard n\'a pas les permissions <i>RESEAU</i>, ce qui fait qu\'aucune donnée ne peut être transmise.</string>
+    <string name="setup_wizard_welcome_info_footnote">* Bien sûr, Vault Keyboard n\'est pas un mouchard. Son code source est disponible pour le vérifier. De plus Vault Keyboard n\'a pas les permissions <i>RESEAU</i>, ce qui fait qu\'aucune donnée ne peut être transmise.</string>
     <string name="setup_wizard_welcome_privacy_action">Politique de confidentialité…</string>
     <string name="setup_wizard_skip">Ignorer</string>
     <string name="clear_all_dictionary_override">Effacer les substitutions</string>
@@ -653,16 +653,16 @@
     <string name="aosp_dark_theme_description">Thème clavier à couleurs sombres comme AOSP</string>
     <string name="aosp_light_theme_name">Thème clair AOSP</string>
     <string name="aosp_light_theme_description">Thème clavier à couleurs claires comme AOSP</string>
-    <string name="app_share_title">Hello depuis AnySoftKeyboard</string>
-    <string name="app_share_menu_title">Partager AnySoftKeyboard avec</string>
-    <string name="app_share_text">Recommandé : AnySoftKeyboard, un clavier multi-langues hautement personnalisable, respectant la vie privée, gratuit, en sources libres.\nÀ télécharger depuis :\nPlay Store : https://play.google.com/store/apps/details?id=com.menny.android.anysoftkeyboard\nF-Droid : https://f-droid.org/en/packages/com.menny.android.anysoftkeyboard/</string>
+    <string name="app_share_title">Hello depuis Vault Keyboard</string>
+    <string name="app_share_menu_title">Partager Vault Keyboard avec</string>
+    <string name="app_share_text">Vault Keyboard: an Android keyboard that encrypts messages, photos, files and QR codes.\nhttps://vaultsemplice.com/keyboard</string>
     <string name="click_me_for_easter_egg_info">Cliquer pour une surprise</string>
     <string name="delete_all_clipboard_entries">Vider le presse-papiers</string>
     <string name="tip_swipe_from_backspace_to_clear">Astuce : glisser vers la gauche depuis l\'arrière plan pour effacer le mot !</string>
     <string name="notification_read_contacts_ticker">Permission pour les contacts nécessaire</string>
     <string name="notification_action_approve_permission">Approuver l\'autorisation</string>
     <string name="notification_action_dismiss_permission">Désactiver le dictionnaire des contacts</string>
-    <string name="wizard_allow_notification_permission">Autoriser les notifications de AnySoftKeyboard</string>
+    <string name="wizard_allow_notification_permission">Autoriser les notifications de Vault Keyboard</string>
     <string name="setup_wizard_step_notification_permissions_details">Dans de rares cas (par exemple en cas de plantage de l\'application), nous voudrions envoyer une notification à l\'appareil. Ceci est recommandé, mais ne pas autoriser les notifications n\'affectera pas le comportement de l\'application.</string>
     <string name="wizard_skip_notification_permission">Ne pas autoriser les notifications</string>
     <string name="touch_trajectory_correction_title">Correction de la trajectoire tactile</string>
@@ -674,7 +674,7 @@
     <string name="public_notice_thanksgiving_title">Joyeux Thanksgiving !</string>
     <string name="public_notice_thanksgiving_message">Nous vous souhaitons un chaleureux et merveilleux Thanksgiving rempli de gratitude et de paix.</string>
     <string name="public_notice_halloween_title">Joyeux Halloween ! 🎃👻</string>
-    <string name="public_notice_halloween_message">Ayez un Halloween effrayant et amusant de la part de l\'équipe AnySoftKeyboard !</string>
+    <string name="public_notice_halloween_message">Ayez un Halloween effrayant et amusant de la part de l\'équipe Vault Keyboard !</string>
     <string name="public_notice_new_year_title">Bonne année !</string>
     <string name="public_notice_new_year_message">Nous vous souhaitons une nouvelle année brillante, en bonne santé et prospère !</string>
     <string name="public_notice_privacy_day_title">Chiffrement global &amp; Journée mondiale de la vie privée 🔒</string>

@@ -27,7 +27,7 @@ public class QuickTextKeyFactoryTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testCanParseAddOneTypesOfOutputsApi24() {
     List<QuickTextKey> addOns =
         AnyApplication.getQuickTextKeyFactory(getApplicationContext()).getAllAddOns();

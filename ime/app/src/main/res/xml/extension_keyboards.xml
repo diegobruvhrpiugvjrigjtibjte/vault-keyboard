@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ExtensionKeyboards>
+    <ExtensionKeyboard
+            id="6d0f1a52-7a3e-4d53-9d0b-5a11c0de1001"
+            nameResId="@string/vk_theme_auto"
+            extensionKeyboardResId="@xml/ext_kbd_bottom_row_vault"
+            extensionKeyboardType="@integer/extension_keyboard_type_bottom_row"
+            description=""
+            index="0"
+            />
     <!-- top rows -->
     <ExtensionKeyboard
             id="82910c70-ded1-11e0-9572-0800200c9a66"

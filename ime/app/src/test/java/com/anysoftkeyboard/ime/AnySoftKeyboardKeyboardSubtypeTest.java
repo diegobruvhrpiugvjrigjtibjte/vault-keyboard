@@ -103,7 +103,7 @@ public class AnySoftKeyboardKeyboardSubtypeTest extends AnySoftKeyboardBaseTest 
 
   @TargetApi(Build.VERSION_CODES.N)
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testAvailableSubtypesReportedWithLanguageTag() {
     Mockito.reset(mAnySoftKeyboardUnderTest.getInputMethodManager());
 

@@ -3,12 +3,12 @@
            xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2"
            tools:ignore="MissingTranslation">
 
-    <string name="italian_dictionary">Italian</string>
-    <string name="italian_keyboard">Italian</string>
-    <string name="italian_qwerty_with_symbols_keyboard">Italian</string>
-    <string name="italian_qwerty_with_symbols_number_row_keyboard">Italian</string>
-    <string name="italian_qwerty_with_symbols_number_row_alt_keyboard">Italian</string>
-    <string name="italian_qwertz_with_symbols_number_row_alt_keyboard">Italian</string>
+    <string name="italian_dictionary">Italiano</string>
+    <string name="italian_keyboard">Italiano</string>
+    <string name="italian_qwerty_with_symbols_keyboard">Italiano</string>
+    <string name="italian_qwerty_with_symbols_number_row_keyboard">Italiano</string>
+    <string name="italian_qwerty_with_symbols_number_row_alt_keyboard">Italiano</string>
+    <string name="italian_qwertz_with_symbols_number_row_alt_keyboard">Italiano</string>
     <string name="english_qwerty_with_numbers_row_keyboard">English</string>
-    <string name="italian_qwerty_stripped_keyboard">Italian</string>
+    <string name="italian_qwerty_stripped_keyboard">Italiano</string>
 </resources>

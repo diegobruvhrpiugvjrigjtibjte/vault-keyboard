@@ -17,6 +17,7 @@
 package com.anysoftkeyboard.devicespecific;
 
 import android.content.ClipData;
+import android.content.ClipDescription;
 import android.content.ClipboardManager;
 import android.content.Context;
 import android.text.TextUtils;
@@ -97,6 +98,10 @@ public abstract class ClipboardV11 implements Clipboard {
     final var addedListener = mClipboardEntryAddedListener;
     if (addedListener != null) {
       var cp = mClipboardManager.hasPrimaryClip() ? mClipboardManager.getPrimaryClip() : null;
+      if (cp != null && isSensitive(cp.getDescription())) {
+        // a password or a decrypted message: it never enters the history
+        return;
+      }
       if (cp != null && cp.getItemCount() > 0) {
         // we're only taking the first item!
         // complex clips (multiple items) means that it was a multi-selection
@@ -117,6 +122,13 @@ public abstract class ClipboardV11 implements Clipboard {
         addedListener.onClipboardCleared();
       }
     }
+  }
+
+  private static boolean isSensitive(@Nullable ClipDescription description) {
+    // ClipDescription.EXTRA_IS_SENSITIVE exists from Android 13, apps set it also on older versions
+    return description != null
+        && description.getExtras() != null
+        && description.getExtras().getBoolean("android.content.extra.IS_SENSITIVE", false);
   }
 
   private boolean alreadyKnownText(CharSequence text) {

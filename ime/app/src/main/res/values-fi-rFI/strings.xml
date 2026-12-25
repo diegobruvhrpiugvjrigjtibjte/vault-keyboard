@@ -308,7 +308,7 @@
     <string name="allow_suggestions_restart_summary">Nollaa ehdotukset, kun kohdistinta liikutetaan</string>
     <!-- settings - keyboard group -->
     <string name="keyboards_group">Näppäimistöt</string>
-    <string name="symbols_keyboard">123!#()</string>
+    <string name="symbols_keyboard">\?123</string>
     <string name="symbols_alt_keyboard">{}\_</string>
     <string name="symbols_alt_num_keyboard">123</string>
     <string name="symbols_phone_keyboard">puhelin</string>
@@ -444,7 +444,7 @@
     <string name="emoji_default_skin_tone_value_random_type">Satunnainen ihon sävy</string>
     <string name="developer_tools">Kehittäjätyökalut</string>
     <string name="click_for_developer_features">Kehittäjätyökalut</string>
-    <string name="click_for_developer_features_summary">Eri työkaluja AnySoftKeyboard
+    <string name="click_for_developer_features_summary">Eri työkaluja Vault Keyboard
         kehittäjille
     </string>
     <string name="failed_to_create_mem_dump">Muistivedostiedoston luonti epäonnistui:
@@ -487,7 +487,7 @@
     <string name="setup_wizard_step_three_action_themes">Valitse teema…</string>
     <string name="setup_wizard_step_three_action_all_settings">Hallitse kaikkea muuta…</string>
     <string name="setup_wizard_step_download_title">Lataa kielipaketteja</string>
-    <string name="setup_wizard_step_download_details">Ilahdut varmasti siitä, että <i>AnySoftKeyboard</i> tukee kymmeniä kieliä. Lataa haluamasi kielipaketti ja nauti kirjoittamisesta laitteellasi
+    <string name="setup_wizard_step_download_details">Ilahdut varmasti siitä, että <i>Vault Keyboard</i> tukee kymmeniä kieliä. Lataa haluamasi kielipaketti ja nauti kirjoittamisesta laitteellasi
         millä tahansa kielellä.</string>
     <string name="setup_wizard_step_download_action">Lataa kielipaketti</string>
     <string name="setup_wizard_step_download_skip_action">Ohita</string>
@@ -509,7 +509,7 @@
     <string name="wizard_allow_contacts_permission">Salli yhteystietopohjaiset kirjoitusehdotukset</string>
     <string name="turn_off_contacts_dictionary">Poista yhteystietosanakirja käytöstä</string>
     <string name="read_more_about_permissions">Lue lisää käyttöoikeuksista…</string>
-    <string name="ask_beta_link_promo">Hei! Haluatko uusia <i>AnySoftKeyboard</i> juttuja nopeammin? Sitten
+    <string name="ask_beta_link_promo">Hei! Haluatko uusia <i>Vault Keyboard</i> juttuja nopeammin? Sitten
         olet onnekas! <i>BETA</i>-kanava on  <b>sinun</b> saatavillasi!\nRekisteröidy alla olevasta 
         linkistä ja päivitä <i>Google Play</i> -sovelluskaupassa!\n\n
         https://play.google.com/apps/testing/com.menny.android.anysoftkeyboard \n\nJa kiitos
@@ -537,8 +537,8 @@
     <string name="aosp_light_theme_name">AOSP vaalea teema</string>
     <string name="aosp_light_theme_description">Vaaleavärinen, AOSP-inspiroitu näppäimistön teema</string>
     <string name="app_share_title">Hei AnySoftKeyboardilta</string>
-    <string name="app_share_menu_title">Jaa AnySoftKeyboard…</string>
-    <string name="app_share_text">Saanen suositella avoimen lähdekoodin yksityisyyteen keskittynyttä, ilmaista ja muokattavaa monikielistä Android-näppäimistösovellusta AnySoftKeyboardia.\nHanki täältä:\nPlay-kauppa: https://play.google.com/store/apps/details?id=com.menny.android.anysoftkeyboard\nF-Droid: https://f-droid.org/en/packages/com.menny.android.anysoftkeyboard/</string>
+    <string name="app_share_menu_title">Jaa Vault Keyboard…</string>
+    <string name="app_share_text">Vault Keyboard: an Android keyboard that encrypts messages, photos, files and QR codes.\nhttps://vaultsemplice.com/keyboard</string>
     <string name="click_me_for_easter_egg_info">Klikkaa minua, tiedossa yllätys</string>
     <!-- Holiday and Event Public Notices -->
 </resources>

@@ -31,7 +31,7 @@ public class AnySoftKeyboardForceLocaleTest extends AnySoftKeyboardBaseTest {
 
   @RequiresApi(api = Build.VERSION_CODES.N)
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   @SuppressLint("UseSdkSuppress")
   public void testSetAndResetValueAPI24() {
     Assert.assertEquals(
@@ -94,7 +94,7 @@ public class AnySoftKeyboardForceLocaleTest extends AnySoftKeyboardBaseTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testSetEmptyValue() {
     Assert.assertEquals(
         Locale.getDefault().getDisplayName(),

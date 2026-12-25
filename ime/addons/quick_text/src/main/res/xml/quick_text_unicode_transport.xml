@@ -45,12 +45,14 @@
     <Key android:keyLabel="&#128740;️" android:keyOutputText="&#128740;️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="railway,track,railway_track"/>
     <Key android:keyLabel="&#128738;️" android:keyOutputText="&#128738;️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="oil,drum,oil_drum"/>
     <Key android:keyLabel="⛽" android:keyOutputText="⛽" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="fuel,pump,fuel_pump"/>
+    <Key android:keyLabel="&#128734;" android:keyOutputText="&#128734;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="wheel"/>
     <Key android:keyLabel="&#128680;" android:keyOutputText="&#128680;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="police,car,light,police_car_light"/>
     <Key android:keyLabel="&#128677;" android:keyOutputText="&#128677;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="horizontal,traffic,light,horizontal_traffic_light"/>
     <Key android:keyLabel="&#128678;" android:keyOutputText="&#128678;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="vertical,traffic,light,vertical_traffic_light"/>
     <Key android:keyLabel="&#128721;" android:keyOutputText="&#128721;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="stop,sign,stop_sign"/>
     <Key android:keyLabel="&#128679;" android:keyOutputText="&#128679;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="construction"/>
     <Key android:keyLabel="⚓" android:keyOutputText="⚓" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="anchor"/>
+    <Key android:keyLabel="&#128735;" android:keyOutputText="&#128735;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="ring,buoy,ring_buoy"/>
     <Key android:keyLabel="⛵" android:keyOutputText="⛵" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="sailboat"/>
     <Key android:keyLabel="&#128758;" android:keyOutputText="&#128758;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="canoe"/>
     <Key android:keyLabel="&#128676;" android:keyOutputText="&#128676;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="speedboat"/>

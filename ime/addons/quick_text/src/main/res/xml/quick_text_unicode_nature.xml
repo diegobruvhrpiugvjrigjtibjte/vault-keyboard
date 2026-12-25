@@ -21,6 +21,8 @@
     <Key android:keyLabel="&#128005;" android:keyOutputText="&#128005;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="tiger"/>
     <Key android:keyLabel="&#128006;" android:keyOutputText="&#128006;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="leopard"/>
     <Key android:keyLabel="&#128052;" android:keyOutputText="&#128052;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="horse,face,horse_face"/>
+    <Key android:keyLabel="&#129742;" android:keyOutputText="&#129742;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="moose"/>
+    <Key android:keyLabel="&#129743;" android:keyOutputText="&#129743;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="donkey"/>
     <Key android:keyLabel="&#128014;" android:keyOutputText="&#128014;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="horse"/>
     <Key android:keyLabel="&#129412;" android:keyOutputText="&#129412;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="unicorn"/>
     <Key android:keyLabel="&#129427;" android:keyOutputText="&#129427;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="zebra"/>
@@ -83,6 +85,10 @@
     <Key android:keyLabel="&#129449;" android:keyOutputText="&#129449;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="flamingo"/>
     <Key android:keyLabel="&#129434;" android:keyOutputText="&#129434;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="peacock"/>
     <Key android:keyLabel="&#129436;" android:keyOutputText="&#129436;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="parrot"/>
+    <Key android:keyLabel="&#129725;" android:keyOutputText="&#129725;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="wing"/>
+    <Key android:keyLabel="&#128038;‍⬛" android:keyOutputText="&#128038;‍⬛" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="black,bird,black_bird"/>
+    <Key android:keyLabel="&#129727;" android:keyOutputText="&#129727;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="goose"/>
+    <Key android:keyLabel="&#128038;‍&#128293;" android:keyOutputText="&#128038;‍&#128293;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="phoenix"/>
     <Key android:keyLabel="&#128056;" android:keyOutputText="&#128056;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="frog"/>
     <Key android:keyLabel="&#128010;" android:keyOutputText="&#128010;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="crocodile"/>
     <Key android:keyLabel="&#128034;" android:keyOutputText="&#128034;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="turtle"/>
@@ -95,6 +101,7 @@
     <Key android:keyLabel="&#128051;" android:keyOutputText="&#128051;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="spouting,whale,spouting_whale"/>
     <Key android:keyLabel="&#128011;" android:keyOutputText="&#128011;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="whale"/>
     <Key android:keyLabel="&#128044;" android:keyOutputText="&#128044;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="dolphin"/>
+    <Key android:keyLabel="&#129741;" android:keyOutputText="&#129741;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="orca"/>
     <Key android:keyLabel="&#129453;" android:keyOutputText="&#129453;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="seal"/>
     <Key android:keyLabel="&#128031;" android:keyOutputText="&#128031;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="fish"/>
     <Key android:keyLabel="&#128032;" android:keyOutputText="&#128032;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="tropical,fish,tropical_fish"/>
@@ -102,6 +109,13 @@
     <Key android:keyLabel="&#129416;" android:keyOutputText="&#129416;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="shark"/>
     <Key android:keyLabel="&#128025;" android:keyOutputText="&#128025;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="octopus"/>
     <Key android:keyLabel="&#128026;" android:keyOutputText="&#128026;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="spiral,shell,spiral_shell"/>
+    <Key android:keyLabel="&#129720;" android:keyOutputText="&#129720;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="coral"/>
+    <Key android:keyLabel="&#129724;" android:keyOutputText="&#129724;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="jellyfish"/>
+    <Key android:keyLabel="&#129408;" android:keyOutputText="&#129408;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="crab"/>
+    <Key android:keyLabel="&#129438;" android:keyOutputText="&#129438;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="lobster"/>
+    <Key android:keyLabel="&#129424;" android:keyOutputText="&#129424;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="shrimp"/>
+    <Key android:keyLabel="&#129425;" android:keyOutputText="&#129425;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="squid"/>
+    <Key android:keyLabel="&#129450;" android:keyOutputText="&#129450;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="oyster"/>
     <Key android:keyLabel="&#128012;" android:keyOutputText="&#128012;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="snail"/>
     <Key android:keyLabel="&#129419;" android:keyOutputText="&#129419;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="butterfly"/>
     <Key android:keyLabel="&#128027;" android:keyOutputText="&#128027;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="bug"/>
@@ -121,6 +135,7 @@
     <Key android:keyLabel="&#128144;" android:keyOutputText="&#128144;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="bouquet"/>
     <Key android:keyLabel="&#127800;" android:keyOutputText="&#127800;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="cherry,blossom,cherry_blossom"/>
     <Key android:keyLabel="&#128174;" android:keyOutputText="&#128174;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="white,flower,white_flower"/>
+    <Key android:keyLabel="&#129719;" android:keyOutputText="&#129719;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="lotus"/>
     <Key android:keyLabel="&#127989;️" android:keyOutputText="&#127989;️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="rosette"/>
     <Key android:keyLabel="&#127801;" android:keyOutputText="&#127801;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="rose"/>
     <Key android:keyLabel="&#129344;" android:keyOutputText="&#129344;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="wilted,flower,wilted_flower"/>
@@ -128,6 +143,7 @@
     <Key android:keyLabel="&#127803;" android:keyOutputText="&#127803;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="sunflower"/>
     <Key android:keyLabel="&#127804;" android:keyOutputText="&#127804;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="blossom"/>
     <Key android:keyLabel="&#127799;" android:keyOutputText="&#127799;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="tulip"/>
+    <Key android:keyLabel="&#129723;" android:keyOutputText="&#129723;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="hyacinth"/>
     <Key android:keyLabel="&#127793;" android:keyOutputText="&#127793;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="seedling"/>
     <Key android:keyLabel="&#129716;" android:keyOutputText="&#129716;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="potted,plant,potted_plant"/>
     <Key android:keyLabel="&#127794;" android:keyOutputText="&#127794;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="evergreen,tree,evergreen_tree"/>
@@ -141,10 +157,9 @@
     <Key android:keyLabel="&#127809;" android:keyOutputText="&#127809;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="maple,leaf,maple_leaf"/>
     <Key android:keyLabel="&#127810;" android:keyOutputText="&#127810;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="fallen,leaf,fallen_leaf"/>
     <Key android:keyLabel="&#127811;" android:keyOutputText="&#127811;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="leaf,fluttering,in,wind,leaf_fluttering_in_wind"/>
-    <Key android:keyLabel="&#129408;" android:keyOutputText="&#129408;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="crab"/>
-    <Key android:keyLabel="&#129438;" android:keyOutputText="&#129438;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="lobster"/>
-    <Key android:keyLabel="&#129424;" android:keyOutputText="&#129424;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="shrimp"/>
-    <Key android:keyLabel="&#129425;" android:keyOutputText="&#129425;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="squid"/>
-    <Key android:keyLabel="&#129450;" android:keyOutputText="&#129450;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="oyster"/>
+    <Key android:keyLabel="&#129721;" android:keyOutputText="&#129721;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="empty,nest,empty_nest"/>
+    <Key android:keyLabel="&#129722;" android:keyOutputText="&#129722;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="nest,with,eggs,nest_with_eggs"/>
+    <Key android:keyLabel="&#127812;" android:keyOutputText="&#127812;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="mushroom"/>
+    <Key android:keyLabel="&#129726;" android:keyOutputText="&#129726;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="leafless,tree,leafless_tree"/>
   </Row>
 </Keyboard>

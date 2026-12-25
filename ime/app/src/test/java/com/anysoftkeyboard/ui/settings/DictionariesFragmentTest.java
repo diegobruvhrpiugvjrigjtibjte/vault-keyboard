@@ -14,7 +14,7 @@ import org.robolectric.annotation.Config;
 import org.robolectric.shadows.ShadowToast;
 
 @RunWith(AnySoftKeyboardRobolectricTestRunner.class)
-@Config(sdk = Build.VERSION_CODES.N)
+@Config(sdk = Build.VERSION_CODES.R)
 public class DictionariesFragmentTest extends RobolectricFragmentTestCase<DictionariesFragment> {
 
   @Override

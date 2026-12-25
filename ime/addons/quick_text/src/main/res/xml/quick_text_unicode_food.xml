@@ -6,6 +6,7 @@
     <Key android:keyLabel="&#127817;" android:keyOutputText="&#127817;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="watermelon"/>
     <Key android:keyLabel="&#127818;" android:keyOutputText="&#127818;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="tangerine"/>
     <Key android:keyLabel="&#127819;" android:keyOutputText="&#127819;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="lemon"/>
+    <Key android:keyLabel="&#127819;‍&#129001;" android:keyOutputText="&#127819;‍&#129001;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="lime"/>
     <Key android:keyLabel="&#127820;" android:keyOutputText="&#127820;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="banana"/>
     <Key android:keyLabel="&#127821;" android:keyOutputText="&#127821;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="pineapple"/>
     <Key android:keyLabel="&#129389;" android:keyOutputText="&#129389;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="mango"/>
@@ -32,9 +33,13 @@
     <Key android:keyLabel="&#129382;" android:keyOutputText="&#129382;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="broccoli"/>
     <Key android:keyLabel="&#129476;" android:keyOutputText="&#129476;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="garlic"/>
     <Key android:keyLabel="&#129477;" android:keyOutputText="&#129477;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="onion"/>
-    <Key android:keyLabel="&#127812;" android:keyOutputText="&#127812;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="mushroom"/>
     <Key android:keyLabel="&#129372;" android:keyOutputText="&#129372;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="peanuts"/>
+    <Key android:keyLabel="&#129752;" android:keyOutputText="&#129752;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="beans"/>
     <Key android:keyLabel="&#127792;" android:keyOutputText="&#127792;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="chestnut"/>
+    <Key android:keyLabel="&#129754;" android:keyOutputText="&#129754;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="ginger,root,ginger_root"/>
+    <Key android:keyLabel="&#129755;" android:keyOutputText="&#129755;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="pea,pod,pea_pod"/>
+    <Key android:keyLabel="&#127812;‍&#129003;" android:keyOutputText="&#127812;‍&#129003;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="brown,mushroom,brown_mushroom"/>
+    <Key android:keyLabel="&#129756;" android:keyOutputText="&#129756;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="root,vegetable,root_vegetable"/>
     <Key android:keyLabel="&#127838;" android:keyOutputText="&#127838;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="bread"/>
     <Key android:keyLabel="&#129360;" android:keyOutputText="&#129360;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="croissant"/>
     <Key android:keyLabel="&#129366;" android:keyOutputText="&#129366;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="baguette,bread,baguette_bread"/>
@@ -86,11 +91,6 @@
     <Key android:keyLabel="&#129375;" android:keyOutputText="&#129375;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="dumpling"/>
     <Key android:keyLabel="&#129376;" android:keyOutputText="&#129376;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="fortune,cookie,fortune_cookie"/>
     <Key android:keyLabel="&#129377;" android:keyOutputText="&#129377;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="takeout,box,takeout_box"/>
-    <Key android:keyLabel="&#129408;" android:keyOutputText="&#129408;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="crab"/>
-    <Key android:keyLabel="&#129438;" android:keyOutputText="&#129438;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="lobster"/>
-    <Key android:keyLabel="&#129424;" android:keyOutputText="&#129424;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="shrimp"/>
-    <Key android:keyLabel="&#129425;" android:keyOutputText="&#129425;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="squid"/>
-    <Key android:keyLabel="&#129450;" android:keyOutputText="&#129450;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="oyster"/>
     <Key android:keyLabel="&#127846;" android:keyOutputText="&#127846;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="soft,ice,cream,soft_ice_cream"/>
     <Key android:keyLabel="&#127847;" android:keyOutputText="&#127847;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="shaved,ice,shaved_ice"/>
     <Key android:keyLabel="&#127848;" android:keyOutputText="&#127848;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="ice,cream,ice_cream"/>
@@ -119,6 +119,7 @@
     <Key android:keyLabel="&#127867;" android:keyOutputText="&#127867;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="clinking,beer,mugs,clinking_beer_mugs"/>
     <Key android:keyLabel="&#129346;" android:keyOutputText="&#129346;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="clinking,glasses,clinking_glasses"/>
     <Key android:keyLabel="&#129347;" android:keyOutputText="&#129347;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="tumbler,glass,tumbler_glass"/>
+    <Key android:keyLabel="&#129751;" android:keyOutputText="&#129751;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="pouring,liquid,pouring_liquid"/>
     <Key android:keyLabel="&#129380;" android:keyOutputText="&#129380;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="cup,with,straw,cup_with_straw"/>
     <Key android:keyLabel="&#129483;" android:keyOutputText="&#129483;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="bubble,tea,bubble_tea"/>
     <Key android:keyLabel="&#129475;" android:keyOutputText="&#129475;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="beverage,box,beverage_box"/>
@@ -129,6 +130,7 @@
     <Key android:keyLabel="&#127860;" android:keyOutputText="&#127860;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="fork,and,knife,fork_and_knife"/>
     <Key android:keyLabel="&#129348;" android:keyOutputText="&#129348;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="spoon"/>
     <Key android:keyLabel="&#128298;" android:keyOutputText="&#128298;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="kitchen,knife,kitchen_knife"/>
+    <Key android:keyLabel="&#129753;" android:keyOutputText="&#129753;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="jar"/>
     <Key android:keyLabel="&#127994;" android:keyOutputText="&#127994;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="amphora"/>
   </Row>
 </Keyboard>

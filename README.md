@@ -1,106 +1,109 @@
-# AnySoftKeyboard&nbsp;[![Latest release](https://img.shields.io/github/release/AnySoftKeyboard/AnySoftKeyboard.svg)](https://github.com/AnySoftKeyboard/AnySoftKeyboard/releases)
+<p align="center"><img src="docs/screens/icon.png" width="96" height="96" alt="Vault Keyboard icon"></p>
 
-Discussions can be found on&nbsp;[💬&nbsp;GitHub](https://github.com/AnySoftKeyboard/AnySoftKeyboard/discussions)<br/>
-Follow us on <a rel="me" href="https://hachyderm.io/@anysoftkeyboard">Mastodon</a>
-<br/>
-`main` latest build&nbsp;[![ci-post-merge](https://github.com/AnySoftKeyboard/AnySoftKeyboard/actions/workflows/ci-post-merge.yml/badge.svg)](https://github.com/AnySoftKeyboard/AnySoftKeyboard/actions/workflows/ci-post-merge.yml)<br/>
-`main` coverage&nbsp;[![codecov](https://codecov.io/gh/AnySoftKeyboard/AnySoftKeyboard/branch/main/graph/badge.svg)](https://codecov.io/gh/AnySoftKeyboard/AnySoftKeyboard)<br/>
-<br/>
-Android (f/w 6.0+, API level 23+) on screen keyboard for multiple languages.
+<h1 align="center">Vault Keyboard</h1>
 
-<a href="https://play.google.com/store/apps/details?id=com.menny.android.anysoftkeyboard&utm_source=global_co&utm_medium=prtnr&utm_content=Mar2515&utm_campaign=PartBadge&pcampaignid=MKT-AC-global-none-all-co-pr-py-PartBadges-Oct1515-1"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" height="80pt"/></a>&nbsp;&nbsp;<a href="https://f-droid.org/repository/browse/?fdid=com.menny.android.anysoftkeyboard"><img alt="Get it on F-Droid" src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" height="80pt"/></a>
+<p align="center">An Android keyboard with a lock on it: encrypt and open messages, photos, files and QR codes<br>without leaving the chat you are writing in.</p>
 
-Sign up to beta-channel [here](https://play.google.com/apps/testing/com.menny.android.anysoftkeyboard). Beta versions are pushed via Google Play Store.
+<p align="center">
+  <a href="https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.0/VaultKeyboard-1.0.0-Android.apk"><b>Download the APK (1.0.0)</b></a> ·
+  <a href="https://vaultsemplice.com/keyboard">Website</a> ·
+  <a href="README.it.md">Italiano</a> ·
+  <a href="NOTICE.md">Notices</a>
+</p>
 
-## Features
+Vault Keyboard is a normal keyboard for every app, based on [AnySoftKeyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard), with the encryption of [Vault Semplice](https://vaultsemplice.com) built in. The lock at the left of the suggestions opens a panel over the keys. What it creates opens in the other Vault Semplice apps, and it opens what they create. It has no account and no internet permission.
 
-- All kinds of keyboards:
-  - Supporting lots of languages via external packages. E.g., English (QWERTY, Dvorak, AZERTY, Colemak, and Workman), Hebrew, Russian, Arabic, Lao, Bulgarian, Swiss, German, Swedish, Spanish, Catalan, Belarusian, Portuguese, Ukrainian and [many more](addons/languages/PACKS.md).
-  - Special keyboard for text fields which require only numbers.
-  - Special keyboard for text fields which require email or URI addresses.
-- Physical keyboard is supported as-well.
-- Auto-capitalization.
-- Word suggestions, and Next-Word suggestions.
-  - Automatic correction can be customized, or turned off entirely.
-  - External packages include word lists that can be freely mixed. You can use a French layout and get suggestions for German and Russian!
-- Gesture typing.
-- Cursor control: slide along the space bar to move the cursor (can be turned on in the gesture settings).
-- Dark mode, automatic (based on system) and manual.
-- Power saving mode, disables various features to save battery.
-- Per-app tint, the keyboard changes color depending on the current app.
-- Special key-press effects:
-  - Sound on key press (if phone is not muted).
-  - Vibrate on key press.
-- Voice input.
-- Incognito Mode - will not learn new words, will not keep history of what was typed (including emoji history).
-- Plenty of emojis - long-press the smiley key. You customize those by clicking the Settings icon in emojis window.
-- More on AnySoftKeyboard can be found [here](https://anysoftkeyboard.github.io/).
+<p align="center">
+  <img src="docs/screens/en-light-kb.png" width="200" alt="The keyboard in a chat, with the Open button for the encrypted message just copied">
+  <img src="docs/screens/en-light-panel.png" width="200" alt="The Vault panel over the keys">
+  <img src="docs/screens/en-light-text.png" width="200" alt="Encrypting a message">
+  <img src="docs/screens/en-light-open.png" width="200" alt="A decrypted message with the encrypted reply button">
+</p>
 
-## Releases
+## What it does
 
-### from _main_ branch
+- **Encrypted messages.** Write in the panel, tap *Encrypt and send*: the chat app only ever receives the encrypted text. To read one, copy it: the lock becomes *Open*. *Reply encrypted* continues with the same password or person.
+- **Photos.** Encrypt an image in the clipboard, one from the gallery, or take one that never reaches the gallery. Place, date and camera are removed from the photo unless you ask to keep them.
+- **Files.** Encrypt any file up to 64 MB into a `.vault` and put it straight into the chat (in apps that accept files from the keyboard), share it or save it. Open `.vault` files from the clipboard, from storage or from *Share*.
+- **Vault QR.** Create a QR code whose text, link or Wi-Fi access appears only with a password. Read QR codes with the camera or from an image; links are shown before they are opened.
+- **Contacts and keys.** Save people with a shared password or with their post-quantum public key, create or import your own key, compare security codes by voice.
+- **Options.** Three strengths against guessing, expiry, number of opens, Core Lock with a separate recovery document.
+- **Passwords.** A generator with length and symbols, straight into the field you are filling in.
+- **From other apps.** Select text and choose *Vault* in the menu, or share any file to *Vault*.
+- **A complete keyboard.** Suggestions, correction, gestures, number row, clipboard, backup and all the settings of AnySoftKeyboard. Italian, English, Spanish, French and German are in the app.
+- **The emoji of Android 17** (Unicode 17, Noto 3D), drawn by a font inside the app, also on older phones. Other people see the emoji of their own phone.
+- **Light, dark, black or your own colours.** Panel in English and Italian.
 
-#### IME - AnySoftKeyboard
+<p align="center">
+  <img src="docs/screens/en-dark-kb.png" width="200" alt="Dark theme">
+  <img src="docs/screens/en-dark-panel.png" width="200" alt="The Vault panel, dark">
+  <img src="docs/screens/en-dark-qr.png" width="200" alt="A Vault QR code just created">
+  <img src="docs/screens/en-dark-emoji.png" width="200" alt="The emoji page">
+</p>
 
-- Every commit to _main_ branch will [deploy](.github/workflows/ci-post-merge.yml) a new release to the _ALPHA_ channel in Google Play-Store. You can subscribe to this release channel by joining the [Google Groups](https://groups.google.com/d/forum/anysoftkeyboard-alpha-testers) group, and opt-in by visiting [this link](https://play.google.com/apps/testing/com.menny.android.anysoftkeyboard).
-- Every Wednesday the latest _ALPHA_ will be [promoted](.github/workflows/deployment_promote.yml) to _BETA_. You can opt-in to this channel by visiting [this link](https://play.google.com/apps/testing/com.menny.android.anysoftkeyboard).
-- Once all requirements for a release were finished, a _STABLE_ release branch (in the format of `release-branch-ime-vX.X-rX`) will be cut. Every commit to this branch will be automatically published to Google Play Store (_STABLE_ channel) and will roll-out users gradually.
+## Encryption
 
-#### AddOns
+The code is the one of the main Vault Semplice Android app, tested on the same sample files as the other apps.
 
-- Every commit to _main_ branch will [deploy](.github/workflows/ci-post-merge.yml) all addons to closed-testing _ALPHA_ channel in Google Play-Store. If you want to subscribe to this channel, open a [ticket](https://github.com/AnySoftKeyboard/AnySoftKeyboard/discussions/3391) and asking to join.
-- Every Wednesday the latest _ALPHA_ will be promoted to _BETA_. This is only for supported packs. The _BETA_ channel is an open-testing group, you can subscribe to this release channel by joining the _BETA_ channel for each [addon](addons/languages/PACKS.md).
-- Once all requirements for a release were finished, a _STABLE_ release branch (in the format of `release-branch-addons-vX.X-rX`) will be cut. Every commit to this branch will be automatically published to Google Play Store (_STABLE_ channel) and will roll-out users gradually.
+| | |
+|---|---|
+| Password vaults and messages | format 4: Argon2id 64 MiB with 3, 6 or 10 passes, AES-256-GCM, no readable metadata |
+| For someone's key | ML-KEM-1024 + X25519 hybrid, HKDF-SHA-512, AES-256-GCM |
+| Core Lock | 50 to 1000 layers and a recovery document protected by its own password |
+| QR codes | Vault QR (VQR1) |
+| Older vaults | formats 1, 2 and 3, Core Lock 1 and 2, and the old encrypted text still open |
 
-### from _release-branch_
+File format: [FORMAT-4.md](https://github.com/diegobruvhrpiugvjrigjtibjte/vault-semplice/blob/main/docs/FORMAT-4.md).
 
-#### IME - AnySoftKeyboard
+## Privacy
 
-- Each new commit to the release-branch will be published to 10% of the users.
-- Each day - if no new commit was pushed to the release-branch - we will increase the roll-out.
-- When roll-out reaches 100%, an fdroid release will be made.
+- **No internet permission**: the keyboard cannot send what you type anywhere. There is no account, no analytics, no crash report.
+- The panel has its own text field: the app you are in receives only the encrypted result.
+- The last password is kept in memory for 10 minutes or until the screen turns off; you can switch this off. Passwords and keys you choose to remember are encrypted with the Android Keystore.
+- What you copy after decrypting is removed from the clipboard after one minute.
+- The panel cannot be captured in screenshots. The keyboard's data is not included in Android's cloud backup.
+- Permissions: vibration; the user dictionary; contacts, only if you turn on name suggestions.
 
-#### AddOns
+## Install
 
-- Each new commit to the release-branch will be published to 10% of the users.
-- Each day - if no new commit was pushed to the release-branch - we will increase the roll-out.
+1. Download [VaultKeyboard-1.0.0-Android.apk](https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.0/VaultKeyboard-1.0.0-Android.apk) on the phone and open it.
+2. Open Vault Keyboard, tap *Turn it on* and enable it in the list. Android shows the same warning for every keyboard.
+3. Tap *Choose it as my keyboard*.
 
-### How to Start a New Release
+Android 10 or newer. The SHA-256 of the APK is in [SHA256SUMS.txt](https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.0/SHA256SUMS.txt). The SHA-256 of the signing certificate is
+`7f:1c:26:31:db:aa:8f:13:f8:44:f8:62:14:e0:dd:f0:01:1b:46:f0:23:d8:2a:3f:8b:b9:f3:8e:d1:0e:7c:de`.
 
-1. Cut a release branch from `main`: `release-branch-addons-vX.X-rX` (or `release-branch-ime-vX.X-rX`).
-2. In `addons/build.gradle` (or `ime/build.gradle`), bump `minor` and update `patchOffset` by appending `-<last_patch_number_of_previous_release>` to reset the patch counter.
-3. In `.github/workflows/deployment_promote.yml`, update `refname` in the matrix strategy to point to the new release branch.
-4. Submit a PR with these updates targeting the new `release-branch-...` base branch.
+## Limits
 
-## Read more
+- **A forgotten password or a lost private key cannot be recovered.** Save a copy of your key.
+- Expiry and number of opens are respected by the Vault Semplice apps; they are not a cryptographic guarantee against someone who copies the file and changes the clock or the program.
+- The other person needs a Vault Semplice app, the website or this keyboard to open what you send.
+- Some apps do not accept images or files from a keyboard: then use *Share*. Some apps shorten very long messages: send a file instead.
+- An app that is allowed to read the screen (accessibility) can see a message while it is open.
+- Files are handled in memory, up to 64 MB. For larger ones use the Vault Semplice app.
+- Version 1.0.0 was tested on Android 10 and Android 17 emulators and with automated tests, not yet on real phones.
 
-- Our fancy [web-site](https://anysoftkeyboard.github.io/)
-- [Language-Pack](addons/languages/PACKS.md) add-ons in this repo.
-- [Theme](addons/themes/PACKS.md) add-ons in this repo.
-- [Quick-Text](addons/quicktexts/PACKS.md) add-ons in this repo.
-- [Crowdin](https://crowdin.com/project/anysoftkeyboard) to translate the app to your language. [![Crowdin](https://badges.crowdin.net/anysoftkeyboard/localized.svg)](https://crowdin.com/project/anysoftkeyboard)
+## Build
 
-# Development/Contributing
+```
+./gradlew :ime:vault:testDebugUnitTest :ime:app:assembleDebug
+./gradlew :ime:app:assembleRelease   # outputs/apk/ime_release.apk
+```
 
-Want to develop a new feature, fix a bug, or add new language-pack? Read more [here](CONTRIBUTING.md).
-Contributors should adhere to the [Code of Conduct](CODE_OF_CONDUCT.md) document.
+JDK 21 and the Android SDK. The release is signed with the key described in `~/.config/vault-keyboard/keystore.properties`; use your own.
 
-## Copyright requirement
+| Where | What |
+|---|---|
+| `ime/vault` | panel, encryption, QR codes, contacts, keys, home screen |
+| `ime/app/.../SoftKeyboard.java` | where the panel meets the keyboard |
+| `tools-vault` | scripts for themes, icons and the emoji font |
+| everything else | AnySoftKeyboard |
 
-_Remember:_ the components in this repository are released under the Apache2 license. By contributing to this repository you give all copyright and distribution rights to the [AnySoftKeyboard maintainer](https://github.com/menny).
+## License
 
-# License
+Two licenses, explained in [NOTICE.md](NOTICE.md):
 
-    Copyright 2009 Menny Even-Danan
+- everything that comes from AnySoftKeyboard: [Apache License 2.0](LICENSE), Copyright Menny Even-Danan and the AnySoftKeyboard contributors. They do not make or endorse this version;
+- the Vault Semplice part (`ime/vault`, `tools-vault`, name and icon): Copyright 2026 Diego Lacarbonara, public code under the [PolyForm Noncommercial License 1.0.0](LICENSE-VAULT.md) with [additional permissions](PERMISSIONS.md). The official app is free for everyone, also for work. Putting this part in a product that makes money needs a [commercial license](COMMERCIAL.md).
 
-    Licensed under the Apache License, Version 2.0 (the "License");
-    you may not use this file except in compliance with the License.
-    You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-    Unless required by applicable law or agreed to in writing, software
-    distributed under the License is distributed on an "AS IS" BASIS,
-    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-    See the License for the specific language governing permissions and
-    limitations under the License.
+Security reports: [SECURITY.md](SECURITY.md).

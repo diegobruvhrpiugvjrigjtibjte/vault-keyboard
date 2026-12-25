@@ -77,7 +77,14 @@ public class QuickTextPagerView extends LinearLayout
       ViewPager.OnPageChangeListener onPageChangeListener,
       int startIndex) {
     PagerSlidingTabStrip pagerTabStrip = rootView.findViewById(R.id.pager_tabs);
-    pagerTabStrip.setTextSize((int) tabTitleTextSize);
+    pagerTabStrip.setShouldExpand(true);
+    pagerTabStrip.setTabPaddingLeftRight(0);
+    pagerTabStrip.setUnderlineHeight(0);
+    pagerTabStrip.setDividerColor(Color.TRANSPARENT);
+    pagerTabStrip.setTextSize((int) (tabTitleTextSize * 1.25f));
+    final android.graphics.Typeface emoji =
+        com.vaultsemplice.keyboard.EmojiFont.get(rootView.getContext());
+    if (emoji != null) pagerTabStrip.setTypeface(emoji, android.graphics.Typeface.NORMAL);
     pagerTabStrip.setTextColor(tabTitleTextColor.getDefaultColor());
     pagerTabStrip.setIndicatorColor(tabTitleTextColor.getDefaultColor());
     pager.setAdapter(adapter);

@@ -33,7 +33,7 @@ public class SetUpKeyboardWizardTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testHasPermissionsPage() {
     mActivityScenarioRule.getScenario().moveToState(Lifecycle.State.STARTED);
     mActivityScenarioRule

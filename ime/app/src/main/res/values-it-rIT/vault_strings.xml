@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ignored_words_dict_settings_titlebar">Parole ignorate</string>
+    <string name="ignored_words_dict_editor">Elenco delle parole ignorate</string>
+    <string name="ignored_words_dict_empty_text">Non ci sono parole ignorate.\nPuoi aggiungerne una adesso.</string>
+    <string name="ignored_words_dict_prefs_provider">Parole ignorate</string>
+    <string name="gesture_typing_disabled_low_ram">La digitazione gestuale è spenta sui telefoni con poca memoria, per tenere fluida la scrittura.</string>
+    <string name="notification_action_approve_permission">Consenti</string>
+    <string name="notification_action_dismiss_permission">Spegni il dizionario dei contatti</string>
+    <string name="touch_trajectory_correction_title">Correzione della traiettoria</string>
+    <string name="touch_trajectory_correction_summary_on">Quando scrivi in fretta usa sia il punto in cui tocchi sia quello in cui alzi il dito</string>
+    <string name="touch_trajectory_correction_summary_off">Usa solo il punto in cui alzi il dito</string>
+    <string name="touch_offset_calibration_title">Calibrazione del tocco</string>
+    <string name="touch_offset_calibration_summary_on">Si adatta a dove tocchi davvero i tasti, quando i suggerimenti sono accesi</string>
+    <string name="touch_offset_calibration_summary_off">Usa i bordi normali dei tasti</string>
+    <string name="touch_offset_calibration_details_title">Dettagli della calibrazione</string>
+    <string name="touch_offset_calibration_details_summary">Guarda quanto ha imparato e azzera i profili</string>
+    <string name="touch_offset_inspector_title">Dettagli della calibrazione</string>
+    <string name="touch_offset_inspector_legend">Dove cadono i tocchi (ingranditi 3 volte):</string>
+    <string name="touch_offset_inspector_legend_centered">Al centro</string>
+    <string name="touch_offset_inspector_legend_small">Piccolo</string>
+    <string name="touch_offset_inspector_legend_medium">Medio</string>
+    <string name="touch_offset_inspector_legend_high">Grande</string>
+    <string name="touch_offset_inspector_how_it_works_title">Come funziona</string>
+    <string name="touch_offset_inspector_how_arrows_title">Cosa mostrano le frecce</string>
+    <string name="touch_offset_inspector_how_arrows_body">Ogni freccia parte dal centro di una delle 6 zone della tastiera e va verso il punto in cui cade davvero il dito (ingrandito 3 volte). Un punto grigio vuol dire che lì i tocchi sono già al centro.</string>
+    <string name="touch_offset_inspector_how_correction_title">Come corregge</string>
+    <string name="touch_offset_inspector_how_correction_body">Quando premi un tasto, la tastiera sposta il punto toccato nel verso opposto alle frecce più vicine, poi sceglie la lettera.</string>
+    <string name="touch_offset_inspector_how_learning_title">Quando impara</string>
+    <string name="touch_offset_inspector_how_learning_body">Impara solo dalle parole scritte con i suggerimenti accesi, mai da password e gesti. Tiene separati verticale, orizzontale e forma della tastiera, e salva quando la tastiera si chiude.</string>
+    <string name="touch_offset_inspector_reset_profile">Azzera questo profilo</string>
+    <string name="touch_offset_inspector_reset_all">Azzera tutto</string>
+    <string name="touch_offset_calibration_reset_profile_toast">Profilo azzerato</string>
+    <string name="touch_offset_calibration_reset_toast">Calibrazione azzerata</string>
+    <string name="touch_offset_inspector_empty_title">Ancora niente da mostrare</string>
+    <string name="touch_offset_inspector_empty_enabled">Scrivi normalmente con i suggerimenti accesi: la tastiera impara da sola.</string>
+    <string name="touch_offset_inspector_empty_disabled">La calibrazione del tocco è spenta. Accendila per cominciare.</string>
+    <string name="touch_offset_profile_portrait">Verticale</string>
+    <string name="touch_offset_profile_landscape">Orizzontale</string>
+    <string name="touch_offset_profile_condense_none">Intera</string>
+    <string name="touch_offset_profile_condense_split">Divisa</string>
+    <string name="touch_offset_profile_condense_left">Sinistra</string>
+    <string name="touch_offset_profile_condense_right">Destra</string>
+    <string name="space_bar_slide_moves_cursor_title">La barra spaziatrice sposta il cursore</string>
+    <string name="space_bar_slide_moves_cursor_summary_on">Scorri sulla barra spaziatrice per spostare il cursore</string>
+    <string name="space_bar_slide_moves_cursor_summary_off">Lo scorrimento sulla barra usa le azioni scelte sotto</string>
+</resources>

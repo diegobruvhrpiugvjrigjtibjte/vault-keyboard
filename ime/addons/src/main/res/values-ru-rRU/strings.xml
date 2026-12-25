@@ -3,7 +3,7 @@
     <string name="search_market_for_addons">Поиск дополнений</string>
     <string name="no_market_store_available_title">Невозможно найти дополнения!</string>
     <string name="no_market_store_available">Не удалось найти магазин приложений на вашем устройстве.\nНевозможно выполнить поиск дополнений!</string>
-    <string name="leaving_ask_to_market_title">Выход из AnySoftKeyboard</string>
-    <string name="leaving_ask_to_market_message">Поиск дополнительных дополнений осуществляется во внешнем приложении.\nPlay Маркет может показывать рекламу и/или отслеживать ваше использование. Это находится вне контроля AnySoftKeyboard.</string>
+    <string name="leaving_ask_to_market_title">Выход из Vault Keyboard</string>
+    <string name="leaving_ask_to_market_message">Поиск дополнительных дополнений осуществляется во внешнем приложении.\nPlay Маркет может показывать рекламу и/или отслеживать ваше использование. Это находится вне контроля Vault Keyboard.</string>
     <string name="cta_continue_to_market">Поиск</string>
 </resources>

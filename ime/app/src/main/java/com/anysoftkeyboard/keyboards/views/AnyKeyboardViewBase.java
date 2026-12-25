@@ -1293,9 +1293,11 @@ public class AnyKeyboardViewBase extends View implements InputViewBinder, Pointe
           fm = mTextFontMetrics;
         }
 
-        if (EmojiUtils.isLabelOfEmoji(label)) {
+        if (EmojiUtils.isLabelOfEmoji(label)
+            || com.vaultsemplice.keyboard.EmojiFont.isEmoji(label)) {
           paint.setTextSize(2f * paint.getTextSize());
         }
+        com.vaultsemplice.keyboard.EmojiFont.apply(getContext(), paint, label);
 
         final float labelHeight = -fm.top;
         // Draw a drop shadow for the text
@@ -1309,7 +1311,7 @@ public class AnyKeyboardViewBase extends View implements InputViewBinder, Pointe
         final float centerY =
             mKeyBackgroundPadding.top
                 + ((float) (key.height - mKeyBackgroundPadding.top - mKeyBackgroundPadding.bottom)
-                    / (keyIsSpace ? 3 : 2)); // the label on the space is a bit higher
+                    / (keyIsSpace && spaceHasIcon() ? 3 : 2)); // the label is higher when there is a space icon
 
         // the X coordinate for the center of the main label text is
         // unaffected by the hints
@@ -1672,6 +1674,8 @@ public class AnyKeyboardViewBase extends View implements InputViewBinder, Pointe
               icon.setState(mDrawableStatesProvider.DRAWABLE_STATE_ACTION_DONE);
               break;
             case EditorInfo.IME_ACTION_GO:
+            case EditorInfo.IME_ACTION_SEND:
+            case EditorInfo.IME_ACTION_NEXT:
               icon.setState(mDrawableStatesProvider.DRAWABLE_STATE_ACTION_GO);
               break;
             case EditorInfo.IME_ACTION_SEARCH:
@@ -1808,6 +1812,15 @@ public class AnyKeyboardViewBase extends View implements InputViewBinder, Pointe
 
   public ThemeResourcesHolder getCurrentResourcesHolder() {
     return mThemeOverlayCombiner.getThemeResources();
+  }
+
+  private boolean spaceHasIcon() {
+    final Drawable icon = getIconForKeyCode(KeyCodes.SPACE);
+    return icon != null && icon.getIntrinsicHeight() > dp1();
+  }
+
+  private float dp1() {
+    return 2 * getResources().getDisplayMetrics().density;
   }
 
   public void setKeyTextColor(ColorStateList keyTextColor) {

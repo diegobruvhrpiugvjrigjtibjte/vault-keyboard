@@ -482,7 +482,7 @@ public abstract class AnySoftKeyboardSuggestions extends AnySoftKeyboardKeyboard
     mCancelSuggestionsAction.setCancelIconVisible(false);
     getInputViewContainer().addStripAction(mCancelSuggestionsAction, false);
     getInputViewContainer()
-        .setActionsStripVisibility(isPredictionOn() || isCurrentKeyboardRadical());
+        .setActionsStripVisibility(true);
     clearSuggestions();
     invalidateTouchOffsetWord();
     Logger.d(
@@ -1529,8 +1529,7 @@ public abstract class AnySoftKeyboardSuggestions extends AnySoftKeyboardKeyboard
         inputViewContainer.setActionsStripVisibility(true);
       } else if (mShowingStripForTagsSearch && suggestions.isEmpty()) {
         mShowingStripForTagsSearch = false;
-        inputViewContainer.setActionsStripVisibility(
-            isPredictionOn() || isCurrentKeyboardRadical());
+        inputViewContainer.setActionsStripVisibility(true);
       }
     }
     mCancelSuggestionsAction.setCancelIconVisible(!suggestions.isEmpty());
@@ -2035,8 +2034,7 @@ public abstract class AnySoftKeyboardSuggestions extends AnySoftKeyboardKeyboard
     // even when normal prediction is off
     final KeyboardViewContainerView inputViewContainer = getInputViewContainer();
     if (inputViewContainer != null) {
-      inputViewContainer.setActionsStripVisibility(
-          isPredictionOn() || isCurrentKeyboardRadical() || isTagsSearchActive());
+      inputViewContainer.setActionsStripVisibility(true);
     }
 
     final Locale locale = keyboard.getLocale();
@@ -2208,6 +2206,11 @@ public abstract class AnySoftKeyboardSuggestions extends AnySoftKeyboardKeyboard
       ImageView closeIcon = mRootView.findViewById(R.id.close_suggestions_strip_icon);
       if (mCandidateView != null) {
         closeIcon.setImageDrawable(mCandidateView.getCloseIcon());
+        // the words scroll under this button: the strip's own background hides them
+        final android.graphics.drawable.Drawable strip = mCandidateView.getBackground();
+        if (strip != null && strip.getConstantState() != null) {
+          mRootView.setBackground(strip.getConstantState().newDrawable().mutate());
+        }
       }
       mRootView.setOnClickListener(
           view -> {

@@ -89,6 +89,8 @@ class KeyPreviewPopupWindow implements KeyPreview {
     mPreviewText.setTextColor(mPreviewPopupTheme.getPreviewKeyTextColor());
 
     mPreviewText.setText(label);
+    mPreviewText.setTypeface(mPreviewPopupTheme.getKeyStyle());
+    com.vaultsemplice.keyboard.EmojiFont.apply(mPreviewText);
     if (label.length() > 1 && key.getCodesCount() < 2) {
       mPreviewText.setTextSize(
           TypedValue.COMPLEX_UNIT_PX, mPreviewPopupTheme.getPreviewLabelTextSize());

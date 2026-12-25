@@ -614,7 +614,7 @@ public class AnyKeyboardViewTouchOffsetTest {
   }
 
   @Test
-  @Config(sdk = Build.VERSION_CODES.N)
+  @Config(sdk = Build.VERSION_CODES.R)
   public void testDirectBootLockedDelaysActivationAndLoadsOnUnlock() {
     SharedPrefsHelper.setPrefsValue(R.string.settings_key_touch_offset_calibration, true);
     TestRxSchedulers.drainAllTasks();

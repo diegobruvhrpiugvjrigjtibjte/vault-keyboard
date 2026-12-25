@@ -70,6 +70,7 @@
 
         <ImageView
             android:id="@+id/rate_app_in_store"
+            android:visibility="gone"
             android:layout_width="40dp"
             android:layout_height="40dp"
             android:background="@drawable/transparent_click_feedback_background"

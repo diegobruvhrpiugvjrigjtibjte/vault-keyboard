@@ -302,6 +302,8 @@ public class CandidateView extends View implements ThemeableChild {
         paint.setColor(themeResources.getHintTextColor());
       }
 
+      com.vaultsemplice.keyboard.EmojiFont.apply(getContext(), paint, suggestion);
+
       // now that we set the typeFace, we can measure
       int wordWidth;
       if ((wordWidth = mWordWidth[i]) == 0) {

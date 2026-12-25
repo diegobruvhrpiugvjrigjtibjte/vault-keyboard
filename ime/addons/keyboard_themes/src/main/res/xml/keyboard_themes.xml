@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <KeyboardThemes>
+    <!-- vault -->
+    <KeyboardTheme id="6d0f1a52-7a3e-4d53-9d0b-5a11c0de0001" index="-10" nameResId="@string/vk_theme_auto" description="@string/vk_theme_auto_about" iconsThemeRes="@style/VaultAutoIcons" popupThemeRes="@style/VaultAutoPopup" themeRes="@style/VaultAutoTheme" />
+    <KeyboardTheme id="6d0f1a52-7a3e-4d53-9d0b-5a11c0de0002" index="-9" nameResId="@string/vk_theme_light" description="@string/vk_theme_light_about" iconsThemeRes="@style/VaultLightIcons" popupThemeRes="@style/VaultLightPopup" themeRes="@style/VaultLightTheme" />
+    <KeyboardTheme id="6d0f1a52-7a3e-4d53-9d0b-5a11c0de0003" index="-8" nameResId="@string/vk_theme_dark" description="@string/vk_theme_dark_about" iconsThemeRes="@style/VaultDarkIcons" popupThemeRes="@style/VaultDarkPopup" themeRes="@style/VaultDarkTheme" />
+    <KeyboardTheme id="6d0f1a52-7a3e-4d53-9d0b-5a11c0de0004" index="-7" nameResId="@string/vk_theme_black" description="@string/vk_theme_black_about" iconsThemeRes="@style/VaultBlackIcons" popupThemeRes="@style/VaultBlackPopup" themeRes="@style/VaultBlackTheme" />
+    <KeyboardTheme id="6d0f1a52-7a3e-4d53-9d0b-5a11c0de0005" index="-6" nameResId="@string/vk_theme_you" description="@string/vk_theme_you_about" iconsThemeRes="@style/VaultYouIcons" popupThemeRes="@style/VaultYouPopup" themeRes="@style/VaultYouTheme" />
+    <!-- /vault -->
     <KeyboardTheme
         description="@string/yochees_dark_keyboard_theme_description"
         iconsThemeRes="@style/YocheesDarkKeyIconTheme"

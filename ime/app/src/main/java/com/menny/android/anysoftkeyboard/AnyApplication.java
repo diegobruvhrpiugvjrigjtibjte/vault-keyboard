@@ -54,9 +54,6 @@ import com.anysoftkeyboard.prefs.DirectBootAwareSharedPreferences;
 import com.anysoftkeyboard.prefs.GlobalPrefsBackup;
 import com.anysoftkeyboard.prefs.RxSharedPrefs;
 import com.anysoftkeyboard.quicktextkeys.QuickTextKeyFactory;
-import com.anysoftkeyboard.releaseinfo.TesterNotification;
-import com.anysoftkeyboard.saywhat.EasterEggs;
-import com.anysoftkeyboard.saywhat.Notices;
 import com.anysoftkeyboard.saywhat.PublicNotice;
 import com.anysoftkeyboard.theme.KeyboardThemeFactory;
 import com.anysoftkeyboard.ui.SendBugReportUiActivity;
@@ -233,13 +230,13 @@ public class AnyApplication extends Application {
                     AppCompatDelegate.setDefaultNightMode(
                         nightMode
                             ? AppCompatDelegate.MODE_NIGHT_YES
-                            : AppCompatDelegate.MODE_NIGHT_NO)));
+                            : AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM)));
     mNightModeSubject.onNext(
         (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
             == Configuration.UI_MODE_NIGHT_YES);
 
-    mPublicNotices = new ArrayList<>(EasterEggs.create());
-    mPublicNotices.addAll(Notices.create(this));
+    // Vault: no notices, jokes or invitations from the original project
+    mPublicNotices = new ArrayList<>();
   }
 
   @VisibleForTesting
@@ -255,8 +252,6 @@ public class AnyApplication extends Application {
   private void onSharedPreferencesReady(@NonNull SharedPreferences sp) {
     setupCrashHandler(sp);
     updateStatistics(sp);
-    TesterNotification.showDragonsIfNeeded(
-        getApplicationContext(), mNotificationDriver, BuildConfig.TESTING_BUILD);
   }
 
   private void prefsAutoRestoreFunction(@NonNull File file) {
@@ -440,20 +435,7 @@ public class AnyApplication extends Application {
     JustPrintExceptionHandler globalErrorHandler = new JustPrintExceptionHandler(osDefaultHandler);
     RxJavaPlugins.setErrorHandler(globalErrorHandler);
     Thread.setDefaultUncaughtExceptionHandler(globalErrorHandler);
-    final Resources resources = getResources();
-    if (sp.getBoolean(
-        resources.getString(R.string.settings_key_show_chewbacca),
-        resources.getBoolean(R.bool.settings_default_show_chewbacca))) {
-      final ChewbaccaUncaughtExceptionHandler chewbaccaUncaughtExceptionHandler =
-          new AnyChewbaccaUncaughtExceptionHandler(this, globalErrorHandler, mNotificationDriver);
-      RxJavaPlugins.setErrorHandler(chewbaccaUncaughtExceptionHandler::reportRxError);
-      Thread.setDefaultUncaughtExceptionHandler(chewbaccaUncaughtExceptionHandler);
-
-      if (chewbaccaUncaughtExceptionHandler.performCrashDetectingFlow()) {
-        Logger.w(TAG, "Previous crash detected and reported!");
-      }
-    }
-
+    // Vault: no crash reports. A keyboard must not write down or send what it was doing.
     Logger.setLogProvider(new NullLogProvider());
   }
 

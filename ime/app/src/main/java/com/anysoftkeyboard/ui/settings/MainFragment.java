@@ -1,17 +1,14 @@
 package com.anysoftkeyboard.ui.settings;
 
-import android.Manifest;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.ContentResolver;
 import android.content.Context;
 import android.content.Intent;
-import android.content.pm.PackageManager;
 import android.graphics.Bitmap;
 import android.graphics.Color;
 import android.graphics.drawable.AnimationDrawable;
 import android.net.Uri;
-import android.os.Build;
 import android.os.Bundle;
 import android.text.SpannableStringBuilder;
 import android.text.Spanned;
@@ -29,7 +26,6 @@ import androidx.annotation.NonNull;
 import androidx.annotation.StringRes;
 import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.AlertDialog;
-import androidx.core.content.ContextCompat;
 import androidx.core.util.Pair;
 import androidx.fragment.app.Fragment;
 import androidx.navigation.Navigation;
@@ -40,7 +36,6 @@ import com.anysoftkeyboard.keyboards.Keyboard;
 import com.anysoftkeyboard.keyboards.views.DemoAnyKeyboardView;
 import com.anysoftkeyboard.permissions.PermissionRequestHelper;
 import com.anysoftkeyboard.prefs.GlobalPrefsBackup;
-import com.anysoftkeyboard.releaseinfo.ChangeLogFragment;
 import com.anysoftkeyboard.rx.RxSchedulers;
 import com.anysoftkeyboard.saywhat.OnUiPage;
 import com.anysoftkeyboard.saywhat.PublicNotice;
@@ -73,7 +68,6 @@ public class MainFragment extends Fragment {
   public static List<GlobalPrefsBackup.ProviderDetails> supportedProviders;
   public static Boolean[] checked;
 
-  private final boolean mTestingBuild;
   @NonNull private final CompositeDisposable mDisposable = new CompositeDisposable();
   private AnimationDrawable mNotConfiguredAnimation = null;
 
@@ -89,7 +83,6 @@ public class MainFragment extends Fragment {
   @SuppressWarnings("ValidFragment")
   @VisibleForTesting
   MainFragment(boolean testingBuild) {
-    mTestingBuild = testingBuild;
   }
 
   @Override
@@ -127,19 +120,11 @@ public class MainFragment extends Fragment {
       }
     }
 
-    final ViewGroup latestChangeLogCard = view.findViewById(R.id.latest_change_log_card);
-    final View latestChangeLogCardContent =
-        ChangeLogFragment.LatestChangeLogViewFactory.createLatestChangeLogView(
-            this,
-            latestChangeLogCard,
-            () ->
-                Navigation.findNavController(requireView())
-                    .navigate(MainFragmentDirections.actionMainFragmentToFullChangeLogFragment()));
-    latestChangeLogCard.addView(latestChangeLogCardContent);
-    View testingView = view.findViewById(R.id.testing_build_message);
-    testingView.setVisibility(mTestingBuild ? View.VISIBLE : View.GONE);
-    View testerSignUp = view.findViewById(R.id.beta_sign_up);
-    testerSignUp.setVisibility(mTestingBuild ? View.GONE : View.VISIBLE);
+    // Vault: no change log, beta programme or web site of the original project
+    view.findViewById(R.id.latest_change_log_card).setVisibility(View.GONE);
+    view.findViewById(R.id.testing_build_message).setVisibility(View.GONE);
+    view.findViewById(R.id.beta_sign_up).setVisibility(View.GONE);
+    view.findViewById(R.id.ask_social_link).setVisibility(View.GONE);
     mDemoAnyKeyboardView = view.findViewById(R.id.demo_keyboard_view);
     mNoNotificationPermissionView =
         view.findViewById(R.id.no_notifications_permission_click_here_root);
@@ -271,13 +256,6 @@ public class MainFragment extends Fragment {
   @AfterPermissionGranted(PermissionRequestHelper.NOTIFICATION_PERMISSION_REQUEST_CODE)
   private void setNotificationPermissionCardVisibility() {
     mNoNotificationPermissionView.setVisibility(View.GONE);
-    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-      if (ContextCompat.checkSelfPermission(
-              requireContext(), Manifest.permission.POST_NOTIFICATIONS)
-          != PackageManager.PERMISSION_GRANTED) {
-        mNoNotificationPermissionView.setVisibility(View.VISIBLE);
-      }
-    }
   }
 
   private void onDemoViewBitmapReady(Bitmap demoViewBitmap) {

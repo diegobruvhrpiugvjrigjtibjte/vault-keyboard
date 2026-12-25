@@ -10,6 +10,7 @@
     <Key android:keyLabel="&#129517;" android:keyOutputText="&#129517;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="compass"/>
     <Key android:keyLabel="&#127956;️" android:keyOutputText="&#127956;️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="snow-capped,mountain,snow-capped_mountain"/>
     <Key android:keyLabel="⛰️" android:keyOutputText="⛰️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="mountain"/>
+    <Key android:keyLabel="&#128728;" android:keyOutputText="&#128728;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="landslide"/>
     <Key android:keyLabel="&#127755;" android:keyOutputText="&#127755;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="volcano"/>
     <Key android:keyLabel="&#128507;" android:keyOutputText="&#128507;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="mount,fuji,mount_fuji"/>
     <Key android:keyLabel="&#127957;️" android:keyOutputText="&#127957;️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="camping"/>
@@ -62,6 +63,7 @@
     <Key android:keyLabel="&#127753;" android:keyOutputText="&#127753;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="bridge,at,night,bridge_at_night"/>
     <Key android:keyLabel="♨️" android:keyOutputText="♨️" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="hot,springs,hot_springs"/>
     <Key android:keyLabel="&#127904;" android:keyOutputText="&#127904;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="carousel,horse,carousel_horse"/>
+    <Key android:keyLabel="&#128733;" android:keyOutputText="&#128733;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="playground,slide,playground_slide"/>
     <Key android:keyLabel="&#127905;" android:keyOutputText="&#127905;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="ferris,wheel,ferris_wheel"/>
     <Key android:keyLabel="&#127906;" android:keyOutputText="&#127906;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="roller,coaster,roller_coaster"/>
     <Key android:keyLabel="&#128136;" android:keyOutputText="&#128136;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="barber,pole,barber_pole"/>
@@ -135,6 +137,7 @@
     <Key android:keyLabel="&#129531;" android:keyOutputText="&#129531;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="roll,of,paper,roll_of_paper"/>
     <Key android:keyLabel="&#129699;" android:keyOutputText="&#129699;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="bucket"/>
     <Key android:keyLabel="&#129532;" android:keyOutputText="&#129532;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="soap"/>
+    <Key android:keyLabel="&#129767;" android:keyOutputText="&#129767;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="bubbles"/>
     <Key android:keyLabel="&#129701;" android:keyOutputText="&#129701;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="toothbrush"/>
     <Key android:keyLabel="&#129533;" android:keyOutputText="&#129533;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="sponge"/>
     <Key android:keyLabel="&#129519;" android:keyOutputText="&#129519;" xmlns:ask="http://schemas.android.com/apk/res-auto" ask:tags="fire,extinguisher,fire_extinguisher"/>

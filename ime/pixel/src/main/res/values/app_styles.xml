@@ -8,6 +8,7 @@
         <item name="android:imeFullscreenBackground">@null</item>
         <item name="preferenceTheme">@style/Theme.AskPrefs</item>
 
+        <item name="android:windowBackground">@color/app_background</item>
         <item name="colorPrimary">@color/app_color_primary</item>
         <item name="colorPrimaryDark">@color/app_color_primary_dark</item>
 
@@ -46,6 +47,7 @@
         <item name="windowActionBar">false</item>
         <item name="android:fitsSystemWindows">false</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/app_light</item>
     </style>
 
     <style name="Theme.AskApp.Popup" parent="Base.Theme.AppCompat.Light.Dialog.FixedSize">
@@ -74,7 +76,7 @@
 
     <style name="Ask.Text.SuggestionsAction.Simple" parent="Ask.Text.SuggestionsAction">
         <item name="android:shadowRadius">0</item>
-        <item name="android:textColor">#CCC</item>
+        <item name="android:textColor">#7585A5</item>
         <item name="android:textStyle">normal</item>
     </style>
 
