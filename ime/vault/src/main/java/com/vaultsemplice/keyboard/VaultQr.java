@@ -31,9 +31,14 @@ final class VaultQr {
     static final int VERSION = 1;
     static final int MEM_LOG2 = 16; // 64 MiB
     static final int PASSES = 3;
+    /** QR Art Studio makes codes of up to 2000 bytes: every app must open them. */
+    static final int MAX_READ_BYTES = 2000;
     static final int MAX_BYTES = 500;
     static final int MIN_PASSWORD = 10;
     private static final int HEADER = 3, SALT = 16, NONCE = 12, TAG = 16;
+    /** The longest valid code: anything bigger is refused before the slow key derivation. */
+    static final int MAX_CODE_BYTES = HEADER + SALT + NONCE + TAG + (MAX_READ_BYTES + 1 + 15) / 16 * 16;
+    private static final int MAX_INPUT = 64 * 1024;
     private static final Pattern B64URL = Pattern.compile("^[A-Za-z0-9_-]+$");
 
     private VaultQr() {}
@@ -48,7 +53,7 @@ final class VaultQr {
 
     /** Encrypts the content and returns the code "VQR1.<data>". */
     static String seal(String content, String password) throws VaultException {
-        if (password == null || password.length() < MIN_PASSWORD) throw fail("short_password");
+        if (password == null || VaultKdf.nfc(password).length() < MIN_PASSWORD) throw fail("short_password");
         byte[] body = (content == null ? "" : content).getBytes(StandardCharsets.UTF_8);
         if (body.length == 0) throw fail("empty");
         if (body.length > MAX_BYTES) throw fail("too_long");
@@ -80,6 +85,7 @@ final class VaultQr {
 
     /** Finds the code in a link, "#VQR1...", "?c=VQR1...", a .vaultqr file or the bare code. */
     static byte[] parse(String input) throws VaultException {
+        if (input != null && input.length() > MAX_INPUT) throw fail("damaged");
         String text = input == null ? "" : input.trim();
         int at = text.indexOf(PREFIX);
         if (at == -1) throw fail("not_vault_qr");
@@ -91,7 +97,9 @@ final class VaultQr {
         } catch (IllegalArgumentException e) {
             throw fail("damaged");
         }
-        if (bytes.length < HEADER + SALT + NONCE + TAG + 16) throw fail("damaged");
+        if (bytes.length < HEADER + SALT + NONCE + TAG + 16 || bytes.length > MAX_CODE_BYTES
+            || (bytes.length - HEADER - SALT - NONCE - TAG) % 16 != 0
+            || !Base64.getUrlEncoder().withoutPadding().encodeToString(bytes).equals(data)) throw fail("damaged");
         if (bytes[0] != VERSION) throw fail("unsupported");
         // refuse parameters a forged code could use to freeze the phone or weaken the key
         if (bytes[1] < 15 || bytes[1] > 18 || bytes[2] < 2 || bytes[2] > 10) throw fail("unsupported");
@@ -117,6 +125,10 @@ final class VaultQr {
         int end = plain.length;
         while (end > 0 && plain[end - 1] == 0) end--;
         try {
+            // canonical padding only: between 1 and 16 zero bytes, none inside the text
+            boolean canonical = end > 0 && end <= MAX_READ_BYTES && plain.length == (end + 1 + 15) / 16 * 16;
+            for (int i = 0; canonical && i < end; i++) canonical = plain[i] != 0;
+            if (!canonical) throw fail("damaged");
             return StandardCharsets.UTF_8.newDecoder()
                 .onMalformedInput(CodingErrorAction.REPORT).onUnmappableCharacter(CodingErrorAction.REPORT)
                 .decode(ByteBuffer.wrap(plain, 0, end)).toString();
@@ -174,10 +186,10 @@ final class VaultQr {
                     host = null;
                 }
             }
-            if (host != null && !host.isEmpty()) {
+            if (host != null && !host.isEmpty() && userInfo.isEmpty()) {
                 Content c = new Content("link", text);
                 if (rest.isEmpty() || rest.charAt(0) != '/') rest = "/" + rest;
-                c.url = scheme + "://" + userInfo + host + port + rest;
+                c.url = scheme + "://" + host + port + rest;
                 c.host = host.startsWith("[") ? host.substring(1, host.length() - 1) : host;
                 c.secure = "https".equals(scheme);
                 return c;

@@ -498,6 +498,7 @@ final class PqCrypto {
                 ? Integer.valueOf(3).equals(Js.getInt(h, "version")) && HYBRID.equals(Js.getStr(a, "kem")) && "HKDF-SHA-512".equals(Js.getStr(a, "kdf"))
                 : Integer.valueOf(2).equals(Js.getInt(h, "version")) && MLKEM768.equals(Js.getStr(a, "kem")) && "HKDF-SHA-256".equals(Js.getStr(a, "kdf"));
             if (!good || !"post-quantum".equals(Js.getStr(h, "mode")) || !"AES-256-GCM".equals(Js.getStr(a, "content"))) throw new IllegalArgumentException();
+            if (!Js.isNull(h, "headerAuthentication") && !"AES-GCM-AAD".equals(Js.getStr(h, "headerAuthentication"))) throw new IllegalArgumentException();
             String[] names = v3
                 ? new String[] {"kemCiphertext", "ephemeralPublicKey", "hkdfSalt", "wrapNonce", "wrappedKey", "fileNonce"}
                 : new String[] {"kemCiphertext", "hkdfSalt", "wrapNonce", "wrappedKey", "fileNonce"};
@@ -601,6 +602,7 @@ final class PqCrypto {
                 try {
                     fileKey = VaultKdf.gcm(false, wrapKey, P.get("wrapNonce"), aad, P.get("wrappedKey"));
                 } catch (javax.crypto.AEADBadTagException firstFiles) {
+                    if (!Js.isNull(c.header, "headerAuthentication")) throw firstFiles;
                     aad = null; // the first version 2 containers had no associated data
                     fileKey = VaultKdf.gcm(false, wrapKey, P.get("wrapNonce"), null, P.get("wrappedKey"));
                 }

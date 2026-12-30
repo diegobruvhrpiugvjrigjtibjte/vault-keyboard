@@ -5,7 +5,7 @@
 <p align="center">Una tastiera Android con il lucchetto: cifri e apri messaggi, foto, file e QR code<br>senza uscire dalla chat in cui stai scrivendo.</p>
 
 <p align="center">
-  <a href="https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.0/VaultKeyboard-1.0.0-Android.apk"><b>Scarica l'APK (1.0.0)</b></a> ·
+  <a href="https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.1/VaultKeyboard-1.0.1-Android.apk"><b>Scarica l'APK (1.0.1)</b></a> ·
   <a href="https://vaultsemplice.com/keyboard?lang=it">Sito</a> ·
   <a href="README.md">English</a> ·
   <a href="NOTICE.md">Avvisi</a>
@@ -66,11 +66,11 @@ Formato dei file: [FORMAT-4.md](https://github.com/diegobruvhrpiugvjrigjtibjte/v
 
 ## Installazione
 
-1. Scarica [VaultKeyboard-1.0.0-Android.apk](https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.0/VaultKeyboard-1.0.0-Android.apk) sul telefono e aprilo.
+1. Scarica [VaultKeyboard-1.0.1-Android.apk](https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.1/VaultKeyboard-1.0.1-Android.apk) sul telefono e aprilo.
 2. Apri Vault Keyboard, tocca *Attivala* e accendila nell'elenco. Android mostra lo stesso avviso per ogni tastiera.
 3. Tocca *Sceglila come tastiera*.
 
-Android 10 o successivo. Lo SHA-256 dell'APK è in [SHA256SUMS.txt](https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.0/SHA256SUMS.txt). Lo SHA-256 del certificato di firma è
+Android 10 o successivo. Lo SHA-256 dell'APK è in [SHA256SUMS.txt](https://github.com/diegobruvhrpiugvjrigjtibjte/vault-keyboard/releases/download/v1.0.1/SHA256SUMS.txt). Lo SHA-256 del certificato di firma è
 `7f:1c:26:31:db:aa:8f:13:f8:44:f8:62:14:e0:dd:f0:01:1b:46:f0:23:d8:2a:3f:8b:b9:f3:8e:d1:0e:7c:de`.
 
 ## Limiti
@@ -81,7 +81,7 @@ Android 10 o successivo. Lo SHA-256 dell'APK è in [SHA256SUMS.txt](https://gith
 - Alcune app non accettano immagini o file da una tastiera: in quel caso usa *Condividi*. Alcune accorciano i messaggi molto lunghi: manda un file.
 - Un'app che ha il permesso di leggere lo schermo (accessibilità) può vedere un messaggio mentre è aperto.
 - I file sono elaborati in memoria, fino a 64 MB. Per quelli più grandi usa l'app Vault Semplice.
-- La versione 1.0.0 è stata provata su emulatori Android 10 e Android 17 e con prove automatiche, non ancora su telefoni veri.
+- La versione 1.0.1 è stata controllata con le prove automatiche; la 1.0.0, con la stessa interfaccia, anche su emulatori Android 10 e Android 17. Nessuna delle due è ancora stata provata su telefoni veri.
 
 ## Licenza
 

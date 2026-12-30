@@ -37,7 +37,7 @@ public class VaultQrTest {
     public void opensTheSharedSamples() throws Exception {
         assertTrue("campioni non trovati: " + VECTORS.getAbsolutePath(), VECTORS.exists());
         JSONArray vectors = new JSONObject(new String(Files.readAllBytes(VECTORS.toPath()), StandardCharsets.UTF_8)).getJSONArray("vectors");
-        assertEquals(5, vectors.length());
+        assertEquals(6, vectors.length());
         for (int i = 0; i < vectors.length(); i++) {
             JSONObject v = vectors.getJSONObject(i);
             assertEquals(v.getString("name"), v.getString("content"), VaultQr.open(v.getString("link"), v.getString("password")));
@@ -93,6 +93,10 @@ public class VaultQrTest {
         byte[] raw = java.util.Base64.getUrlDecoder().decode(ok.substring(5));
         raw[1] = 30; // 2^30 KiB: a forged code must not freeze the phone
         assertEquals("unsupported", code(() -> VaultQr.parse("VQR1." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(raw))));
+        byte[] huge = java.util.Arrays.copyOf(java.util.Base64.getUrlDecoder().decode(ok.substring(5)), VaultQr.MAX_CODE_BYTES + 16);
+        assertEquals("damaged", code(() -> VaultQr.parse("VQR1." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(huge))));
+        assertEquals("damaged", code(() -> VaultQr.parse(new String(new char[70000]).replace('\0', ' ') + ok)));
+        assertEquals("short_password", code(() -> VaultQr.seal("x", "e\u0301e\u0301e\u0301e\u0301e\u0301")));
         raw[1] = 16; raw[0] = 2;
         assertEquals("unsupported", code(() -> VaultQr.parse("VQR1." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(raw))));
     }
@@ -109,6 +113,9 @@ public class VaultQrTest {
         assertFalse(b.secure);
         assertEquals("text", VaultQr.classify("https://example.org/a b").kind);
         assertEquals("text", VaultQr.classify("javascript:alert(1)").kind);
+        // a user name before the host can disguise the real site: shown as plain text, never as a link
+        assertEquals("text", VaultQr.classify("https://www.banca.it@example.org/accedi").kind);
+        assertEquals("text", VaultQr.classify("https://utente:segreto@example.org/").kind);
         assertEquals("text", VaultQr.classify("ciao").kind);
     }
 
