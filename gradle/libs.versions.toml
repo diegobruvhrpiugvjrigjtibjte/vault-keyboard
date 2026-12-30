@@ -7,23 +7,23 @@ sdkCompile = "37"
 sdkMinimum = "29"
 
 # Android Gradle Plugin and Build Plugins
-agp = "9.4.1"
-kotlin = "2.4.10"
-playPublisher = "4.1.1"
-errorpronePlugin = "4.4.0"
-navigationSafeArgs = "2.9.8"
+agp = "9.5.3"
+kotlin = "2.5.0"
+playPublisher = "4.1.2"
+errorpronePlugin = "5.2.0"
+navigationSafeArgs = "2.10.2"
 
 # AndroidX Libraries
-androidxAnnotation = "1.10.0"
-androidxAppcompat = "1.7.1"
+androidxAnnotation = "1.11.0"
+androidxAppcompat = "1.8.0"
 androidxAutofill = "1.3.0"
 androidxCardview = "1.0.0"
-androidxConstraintlayout = "2.2.1"
-androidxCore = "1.18.0"
-androidxFragment = "1.8.9"
+androidxConstraintlayout = "2.2.2"
+androidxCore = "1.20.0"
+androidxFragment = "1.9.2"
 androidxLegacySupport = "1.0.0"
-androidxNavigation = "2.9.8"
-androidxPalette = "1.0.0"
+androidxNavigation = "2.10.2"
+androidxPalette = "1.1.0"
 androidxPreference = "1.2.1"
 androidxRecyclerview = "1.4.0"
 androidxViewpager2 = "1.1.0"
@@ -32,11 +32,11 @@ androidxViewpager2 = "1.1.0"
 androidxTestCore = "1.7.0"
 androidxTestCoreOld = "1.7.0"
 androidxTestJunit = "1.3.0"
-androidxFragmentTesting = "1.8.9"
+androidxFragmentTesting = "1.9.2"
 
 # AndroidX Compose
 androidxActivityCompose = "1.10.0"
-androidxComposeBom = "2025.12.00"
+androidxComposeBom = "2026.12.00"
 
 # Google Libraries
 material = "1.14.0"
@@ -54,23 +54,23 @@ materialtabstrip = "1.1.1"
 easypermissions = "3.0.0"
 
 # ErrorProne
-errorproneCore = "2.50.0"
-errorproneAnnotations = "2.50.0"
+errorproneCore = "2.54.0"
+errorproneAnnotations = "2.54.0"
 
 # Testing
 junit = "4.13.2"
-robolectric = "4.16.1"
-mockito = "2.28.2"
+robolectric = "4.18.1"
+mockito = "5.25.0"
 mockitoKotlin = "1.6.0"
 systemRules = "1.19.0"
 simpleprovider = "1.1.0"
 
 # BuildSrc Dependencies
-gson = "2.14.0"
+gson = "2.15.0"
 httpclient = "4.5.14"
-kotlinReflect = "2.4.10"
-jsoup = "1.22.2"
-guava = "24.1.1-jre"
+kotlinReflect = "2.5.0"
+jsoup = "1.24.1"
+guava = "33.8.0-jre"
 
 [libraries]
 # AndroidX
