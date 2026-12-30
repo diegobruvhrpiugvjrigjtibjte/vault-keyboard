@@ -1,0 +1,9 @@
+name: Vault Semplice CodeQL
+queries:
+  - uses: security-extended
+# Third-party and minified files are checked by Dependabot, not here.
+paths-ignore:
+  - '**/vendor/**'
+  - '**/*.min.js'
+  - '**/*.min.mjs'
+  - '**/node_modules/**'
